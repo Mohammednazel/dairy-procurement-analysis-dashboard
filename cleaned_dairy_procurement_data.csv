@@ -1,0 +1,1001 @@
+SKU_ID,SKU_Description,Department,Supplier,Purchase_Date,Quantity,Unit_Price,Total_Cost,Contract_Status,Normalized_SKU
+XMILK001-Y,Whole Milk 1L,Procurement,Supplier E,2025-08-20,36,246.37,8869.32,Contract,MILK001
+CREAM01-X,Heavy Cream 250ml,Logistics,Supplier B,2025-04-12,55,183.06,10068.3,One-off,CREAM01
+CREAM02-X,Light Cream 250ml,Procurement,Supplier A,2025-01-04,60,234.15,14049.0,One-off,CREAM02
+XYOGURT02-X,Flavored Yogurt 150g,Sales,Supplier C,2025-02-17,16,93.62,1497.92,Contract,YOGURT02
+XCREAM01-X,Heavy Cream 250ml,Logistics,Supplier D,2024-10-12,95,117.52,11164.4,Contract,CREAM01
+XYOGURT02,Flavored Yogurt 150g,Production,Supplier C,2025-07-23,7,94.97,664.79,Contract,YOGURT02
+MILK001,Whole Milk 1L,Production,Supplier B,2025-05-12,64,182.47,11678.08,Contract,MILK001
+XMILK001,Whole Milk 1L,Procurement,Supplier C,2024-10-19,35,95.08,3327.8,One-off,MILK001
+ZMILK002_A,Whole Milk 500ml,Sales,Supplier E,2024-09-26,61,70.81,4319.41,One-off,MILK002
+XCHEDDAR01_A,Cheddar Cheese 200g,Sales,Supplier C,2024-12-23,99,50.68,5017.32,Contract,CHEDDAR01
+YYOGURT02_B,Flavored Yogurt 150g,Production,Supplier B,2024-09-13,55,240.79,13243.45,One-off,YOGURT02
+XCHEDDAR01,Cheddar Cheese 200g,Production,Supplier B,2025-01-28,100,85.48,8548.0,Contract,CHEDDAR01
+XMILK001-Y,Whole Milk 1L,Sales,Supplier A,2025-01-05,52,158.58,8246.16,Contract,MILK001
+XMILK001_A,Whole Milk 1L,Procurement,Supplier C,2025-03-23,61,242.2,14774.2,One-off,MILK001
+BUTTER02-Y,Unsalted Butter 100g,Production,Supplier B,2024-10-30,24,203.79,4890.96,Contract,BUTTER02
+ZBUTTER02,Unsalted Butter 100g,Quality Control,Supplier B,2025-02-19,69,189.13,13049.97,Contract,BUTTER02
+MILK001-X,Whole Milk 1L,Production,Supplier B,2025-01-06,79,243.79,19259.41,Contract,MILK001
+YOGURT02_B,Flavored Yogurt 150g,Production,Supplier B,2025-08-09,6,95.16,570.96,Contract,OGURT02
+YOGURT01-X,Plain Yogurt 150g,Quality Control,Supplier C,2025-03-22,46,53.32,2452.72,Contract,OGURT01
+XBUTTER02_B,Unsalted Butter 100g,Sales,Supplier C,2025-03-03,2,230.17,460.34,One-off,BUTTER02
+BUTTER02-Y,Unsalted Butter 100g,Logistics,Supplier D,2025-02-07,100,127.72,12772.0,One-off,BUTTER02
+YOGURT01,Plain Yogurt 150g,Sales,Supplier E,2025-08-04,62,151.13,9370.06,Contract,OGURT01
+XCREAM02_A,Light Cream 250ml,Production,Supplier A,2025-04-14,4,133.47,533.88,Contract,CREAM02
+ZBUTTER01_B,Salted Butter 100g,Logistics,Supplier E,2025-07-22,13,109.7,1426.1,Contract,BUTTER01
+YMILK001-Y,Whole Milk 1L,Procurement,Supplier D,2025-04-17,11,121.01,1331.11,Contract,MILK001
+XBUTTER02_A,Unsalted Butter 100g,Quality Control,Supplier A,2024-11-10,49,90.76,4447.24,Contract,BUTTER02
+YCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier A,2025-07-18,29,161.3,4677.7,One-off,CHEDDAR02
+YMILK002-X,Whole Milk 500ml,Quality Control,Supplier D,2025-06-07,64,106.78,6833.92,One-off,MILK002
+YYOGURT01-X,Plain Yogurt 150g,Sales,Supplier E,2024-12-19,76,68.08,5174.08,Contract,YOGURT01
+XCHEDDAR01-X,Cheddar Cheese 200g,Quality Control,Supplier B,2025-07-09,90,60.03,5402.7,Contract,CHEDDAR01
+YCREAM01_A,Heavy Cream 250ml,Quality Control,Supplier D,2025-05-06,66,199.95,13196.7,One-off,CREAM01
+XCREAM01,Heavy Cream 250ml,Quality Control,Supplier A,2024-10-20,29,162.74,4719.46,Contract,CREAM01
+ZYOGURT01-Y,Plain Yogurt 150g,Logistics,Supplier E,2024-09-09,98,249.69,24469.62,One-off,YOGURT01
+XYOGURT02_A,Flavored Yogurt 150g,Quality Control,Supplier A,2025-03-21,83,115.86,9616.38,Contract,YOGURT02
+MILK002-X,Whole Milk 500ml,Quality Control,Supplier A,2024-11-27,66,125.06,8253.96,One-off,MILK002
+BUTTER02_A,Unsalted Butter 100g,Quality Control,Supplier B,2025-04-14,12,126.04,1512.48,One-off,BUTTER02
+YMILK002,Whole Milk 500ml,Logistics,Supplier C,2024-09-23,56,230.04,12882.24,One-off,MILK002
+XMILK001-Y,Whole Milk 1L,Logistics,Supplier E,2024-11-16,67,129.1,8649.7,Contract,MILK001
+XCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier A,2024-09-19,70,248.13,17369.1,Contract,CHEDDAR02
+MILK001_B,Whole Milk 1L,Quality Control,Supplier C,2024-09-10,43,121.13,5208.59,One-off,MILK001
+XYOGURT01,Plain Yogurt 150g,Sales,Supplier E,2025-01-27,8,81.54,652.32,One-off,YOGURT01
+ZBUTTER02,Unsalted Butter 100g,Sales,Supplier D,2025-05-22,18,190.18,3423.24,Contract,BUTTER02
+ZBUTTER02_A,Unsalted Butter 100g,Sales,Supplier B,2025-06-29,94,225.32,21180.08,Contract,BUTTER02
+XBUTTER02_B,Unsalted Butter 100g,Production,Supplier C,2025-08-14,2,240.94,481.88,One-off,BUTTER02
+XCHEDDAR01_A,Cheddar Cheese 200g,Quality Control,Supplier B,2025-03-26,17,147.2,2502.4,One-off,CHEDDAR01
+ZMILK002_A,Whole Milk 500ml,Procurement,Supplier A,2024-09-28,83,149.54,12411.82,Contract,MILK002
+ZBUTTER02,Unsalted Butter 100g,Sales,Supplier E,2025-06-23,26,223.92,5821.92,One-off,BUTTER02
+YYOGURT02-Y,Flavored Yogurt 150g,Procurement,Supplier E,2025-08-14,55,90.7,4988.5,One-off,YOGURT02
+XYOGURT01-X,Plain Yogurt 150g,Sales,Supplier E,2024-11-13,98,191.89,18805.22,One-off,YOGURT01
+YCHEDDAR02-X,Cheddar Cheese 500g,Quality Control,Supplier C,2025-07-08,33,209.94,6928.02,Contract,CHEDDAR02
+XBUTTER01,Salted Butter 100g,Logistics,Supplier D,2025-05-06,56,104.81,5869.36,One-off,BUTTER01
+YOGURT02-X,Flavored Yogurt 150g,Procurement,Supplier D,2025-06-28,27,92.59,2499.93,One-off,OGURT02
+BUTTER01,Salted Butter 100g,Logistics,Supplier A,2025-08-14,100,154.7,15470.0,One-off,BUTTER01
+YBUTTER02,Unsalted Butter 100g,Procurement,Supplier C,2025-03-12,65,145.1,9431.5,Contract,BUTTER02
+ZYOGURT01-X,Plain Yogurt 150g,Sales,Supplier D,2025-07-15,78,148.73,11600.94,One-off,YOGURT01
+YBUTTER02_A,Unsalted Butter 100g,Quality Control,Supplier C,2024-11-05,17,144.8,2461.6,One-off,BUTTER02
+XMILK002-Y,Whole Milk 500ml,Production,Supplier A,2025-03-12,16,170.1,2721.6,Contract,MILK002
+ZYOGURT02,Flavored Yogurt 150g,Logistics,Supplier D,2025-07-01,36,235.53,8479.08,Contract,YOGURT02
+ZMILK002-X,Whole Milk 500ml,Procurement,Supplier A,2024-10-24,75,247.06,18529.5,Contract,MILK002
+ZBUTTER02,Unsalted Butter 100g,Sales,Supplier A,2025-05-21,16,63.58,1017.28,One-off,BUTTER02
+YBUTTER02_A,Unsalted Butter 100g,Quality Control,Supplier C,2024-11-05,79,188.7,14907.3,One-off,BUTTER02
+XMILK002_B,Whole Milk 500ml,Sales,Supplier D,2024-12-20,47,56.52,2656.44,One-off,MILK002
+MILK001_B,Whole Milk 1L,Procurement,Supplier D,2025-01-23,61,79.17,4829.37,One-off,MILK001
+YOGURT01_B,Plain Yogurt 150g,Production,Supplier A,2025-06-11,81,215.94,17491.14,Contract,OGURT01
+BUTTER02_B,Unsalted Butter 100g,Procurement,Supplier D,2025-05-24,33,98.17,3239.61,Contract,BUTTER02
+XMILK001_B,Whole Milk 1L,Logistics,Supplier C,2024-11-29,99,94.28,9333.72,One-off,MILK001
+XBUTTER02,Unsalted Butter 100g,Sales,Supplier C,2025-07-29,22,200.11,4402.42,One-off,BUTTER02
+YMILK002,Whole Milk 500ml,Procurement,Supplier D,2025-02-27,96,191.6,18393.6,Contract,MILK002
+YOGURT01,Plain Yogurt 150g,Production,Supplier C,2025-05-18,23,132.31,3043.13,Contract,OGURT01
+ZCREAM02-Y,Light Cream 250ml,Procurement,Supplier D,2025-02-24,53,104.53,5540.09,Contract,CREAM02
+YYOGURT02_A,Flavored Yogurt 150g,Production,Supplier D,2025-05-29,85,127.74,10857.9,Contract,YOGURT02
+XMILK001,Whole Milk 1L,Procurement,Supplier C,2025-02-28,38,184.84,7023.92,Contract,MILK001
+MILK001-Y,Whole Milk 1L,Production,Supplier C,2024-09-18,80,241.29,19303.2,One-off,MILK001
+XCREAM01-X,Heavy Cream 250ml,Sales,Supplier E,2025-08-28,55,242.44,13334.2,Contract,CREAM01
+XCREAM02-X,Light Cream 250ml,Logistics,Supplier D,2025-02-04,35,141.24,4943.4,One-off,CREAM02
+YCHEDDAR02_B,Cheddar Cheese 500g,Sales,Supplier B,2024-09-08,43,172.06,7398.58,One-off,CHEDDAR02
+YMILK001-Y,Whole Milk 1L,Production,Supplier A,2025-02-24,58,51.34,2977.72,Contract,MILK001
+YCREAM02-Y,Light Cream 250ml,Procurement,Supplier C,2025-01-05,12,169.71,2036.52,One-off,CREAM02
+CREAM02-Y,Light Cream 250ml,Procurement,Supplier B,2024-11-09,37,101.68,3762.16,Contract,CREAM02
+XCREAM02,Light Cream 250ml,Procurement,Supplier C,2024-10-30,65,77.02,5006.3,One-off,CREAM02
+YOGURT02-X,Flavored Yogurt 150g,Quality Control,Supplier C,2025-02-25,73,183.26,13377.98,One-off,OGURT02
+ZCREAM02_B,Light Cream 250ml,Quality Control,Supplier A,2025-08-02,41,189.19,7756.79,Contract,CREAM02
+XMILK002,Whole Milk 500ml,Procurement,Supplier E,2025-06-09,58,246.6,14302.8,Contract,MILK002
+ZMILK002-X,Whole Milk 500ml,Procurement,Supplier A,2025-04-12,73,170.31,12432.63,One-off,MILK002
+MILK002-X,Whole Milk 500ml,Procurement,Supplier B,2025-05-09,61,116.75,7121.75,One-off,MILK002
+XCHEDDAR02-Y,Cheddar Cheese 500g,Sales,Supplier B,2025-01-16,55,71.58,3936.9,One-off,CHEDDAR02
+YYOGURT02_A,Flavored Yogurt 150g,Quality Control,Supplier D,2025-07-11,90,208.43,18758.7,One-off,YOGURT02
+YYOGURT01,Plain Yogurt 150g,Sales,Supplier B,2025-06-05,64,69.49,4447.36,Contract,YOGURT01
+XCREAM02_B,Light Cream 250ml,Procurement,Supplier A,2025-03-03,12,52.29,627.48,Contract,CREAM02
+XMILK001_A,Whole Milk 1L,Logistics,Supplier C,2025-07-30,58,147.74,8568.92,Contract,MILK001
+ZCHEDDAR02-Y,Cheddar Cheese 500g,Sales,Supplier D,2024-12-05,2,193.37,386.74,Contract,CHEDDAR02
+ZBUTTER02_B,Unsalted Butter 100g,Quality Control,Supplier C,2024-09-25,95,102.39,9727.05,One-off,BUTTER02
+YOGURT01,Plain Yogurt 150g,Sales,Supplier B,2025-02-12,12,152.05,1824.6,Contract,OGURT01
+XYOGURT02-Y,Flavored Yogurt 150g,Logistics,Supplier C,2025-02-25,93,219.24,20389.32,Contract,YOGURT02
+XCHEDDAR01,Cheddar Cheese 200g,Production,Supplier A,2025-04-24,77,70.79,5450.83,One-off,CHEDDAR01
+XBUTTER01_B,Salted Butter 100g,Sales,Supplier E,2024-09-29,29,51.52,1494.08,Contract,BUTTER01
+YMILK002-X,Whole Milk 500ml,Quality Control,Supplier C,2024-11-16,71,235.43,16715.53,One-off,MILK002
+BUTTER02,Unsalted Butter 100g,Logistics,Supplier D,2024-11-18,84,169.73,14257.32,One-off,BUTTER02
+ZMILK001,Whole Milk 1L,Logistics,Supplier E,2025-07-25,75,226.99,17024.25,Contract,MILK001
+XCHEDDAR02,Cheddar Cheese 500g,Production,Supplier C,2025-02-19,69,57.31,3954.39,Contract,CHEDDAR02
+YCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier E,2025-08-21,33,244.69,8074.77,One-off,CHEDDAR01
+ZCHEDDAR02_A,Cheddar Cheese 500g,Quality Control,Supplier D,2025-07-12,53,85.11,4510.83,One-off,CHEDDAR02
+YOGURT01,Plain Yogurt 150g,Procurement,Supplier D,2024-12-15,76,203.21,15443.96,One-off,OGURT01
+YCHEDDAR02_A,Cheddar Cheese 500g,Production,Supplier D,2025-05-29,36,236.91,8528.76,Contract,CHEDDAR02
+XMILK001-Y,Whole Milk 1L,Logistics,Supplier E,2024-09-06,71,101.41,7200.11,One-off,MILK001
+YYOGURT02,Flavored Yogurt 150g,Sales,Supplier C,2025-07-01,8,231.48,1851.84,Contract,YOGURT02
+XCHEDDAR02-X,Cheddar Cheese 500g,Quality Control,Supplier D,2024-10-10,2,206.02,412.04,One-off,CHEDDAR02
+YMILK002_B,Whole Milk 500ml,Sales,Supplier B,2025-01-24,66,243.6,16077.6,Contract,MILK002
+XBUTTER01,Salted Butter 100g,Quality Control,Supplier B,2025-06-04,44,132.66,5837.04,One-off,BUTTER01
+CREAM02,Light Cream 250ml,Quality Control,Supplier E,2024-09-27,75,75.83,5687.25,One-off,CREAM02
+YCHEDDAR02,Cheddar Cheese 500g,Sales,Supplier E,2025-07-31,2,158.47,316.94,One-off,CHEDDAR02
+XBUTTER02-X,Unsalted Butter 100g,Sales,Supplier D,2025-03-23,29,206.16,5978.64,Contract,BUTTER02
+YOGURT02,Flavored Yogurt 150g,Procurement,Supplier E,2025-04-08,48,153.02,7344.96,Contract,OGURT02
+ZCREAM02-Y,Light Cream 250ml,Procurement,Supplier E,2025-04-15,82,149.48,12257.36,Contract,CREAM02
+YCHEDDAR02,Cheddar Cheese 500g,Production,Supplier B,2025-06-19,37,72.39,2678.43,One-off,CHEDDAR02
+YYOGURT02,Flavored Yogurt 150g,Sales,Supplier B,2025-06-18,7,116.26,813.82,One-off,YOGURT02
+YMILK002,Whole Milk 500ml,Quality Control,Supplier E,2024-09-18,53,136.5,7234.5,Contract,MILK002
+BUTTER01-Y,Salted Butter 100g,Logistics,Supplier E,2025-02-02,50,225.06,11253.0,Contract,BUTTER01
+XYOGURT01_B,Plain Yogurt 150g,Sales,Supplier E,2025-03-23,57,90.89,5180.73,Contract,YOGURT01
+YBUTTER01_B,Salted Butter 100g,Production,Supplier D,2025-07-16,26,199.58,5189.08,One-off,BUTTER01
+CHEDDAR01_B,Cheddar Cheese 200g,Production,Supplier B,2025-05-13,11,234.64,2581.04,Contract,CHEDDAR01
+YOGURT01-X,Plain Yogurt 150g,Quality Control,Supplier D,2025-07-13,22,147.64,3248.08,Contract,OGURT01
+CHEDDAR02_B,Cheddar Cheese 500g,Quality Control,Supplier B,2024-10-15,65,71.89,4672.85,Contract,CHEDDAR02
+YOGURT01,Plain Yogurt 150g,Sales,Supplier E,2024-09-09,27,186.09,5024.43,Contract,OGURT01
+ZMILK002-X,Whole Milk 500ml,Logistics,Supplier B,2025-06-08,4,118.2,472.8,Contract,MILK002
+ZBUTTER02-Y,Unsalted Butter 100g,Production,Supplier C,2025-08-02,12,142.76,1713.12,One-off,BUTTER02
+ZBUTTER02_B,Unsalted Butter 100g,Production,Supplier B,2024-09-25,56,50.23,2812.88,Contract,BUTTER02
+XBUTTER02_B,Unsalted Butter 100g,Sales,Supplier A,2025-08-14,7,180.1,1260.7,Contract,BUTTER02
+XMILK002_B,Whole Milk 500ml,Procurement,Supplier D,2025-07-05,75,103.66,7774.5,One-off,MILK002
+YCHEDDAR01_A,Cheddar Cheese 200g,Sales,Supplier D,2025-04-18,85,57.54,4890.9,Contract,CHEDDAR01
+XCREAM02_A,Light Cream 250ml,Sales,Supplier A,2025-04-03,16,65.76,1052.16,One-off,CREAM02
+YCHEDDAR01-X,Cheddar Cheese 200g,Logistics,Supplier A,2024-12-06,35,136.37,4772.95,One-off,CHEDDAR01
+YYOGURT01_A,Plain Yogurt 150g,Procurement,Supplier D,2025-05-12,94,240.44,22601.36,Contract,YOGURT01
+XYOGURT02,Flavored Yogurt 150g,Quality Control,Supplier B,2024-09-04,11,110.65,1217.15,One-off,YOGURT02
+XCREAM01-Y,Heavy Cream 250ml,Procurement,Supplier D,2024-11-29,29,224.64,6514.56,One-off,CREAM01
+ZBUTTER02,Unsalted Butter 100g,Logistics,Supplier C,2024-12-09,27,244.32,6596.64,One-off,BUTTER02
+ZCREAM01-X,Heavy Cream 250ml,Production,Supplier D,2025-04-01,70,183.08,12815.6,Contract,CREAM01
+ZYOGURT01-X,Plain Yogurt 150g,Quality Control,Supplier B,2024-09-21,73,191.32,13966.36,One-off,YOGURT01
+ZCHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier E,2024-11-03,93,150.13,13962.09,One-off,CHEDDAR02
+ZYOGURT02-Y,Flavored Yogurt 150g,Production,Supplier C,2025-05-11,21,151.55,3182.55,Contract,YOGURT02
+YBUTTER02,Unsalted Butter 100g,Sales,Supplier C,2024-10-29,70,150.65,10545.5,One-off,BUTTER02
+ZCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier E,2025-01-17,94,206.14,19377.16,One-off,CHEDDAR01
+XMILK002-Y,Whole Milk 500ml,Production,Supplier A,2024-11-11,11,164.19,1806.09,One-off,MILK002
+CHEDDAR01_B,Cheddar Cheese 200g,Procurement,Supplier C,2024-11-04,70,139.73,9781.1,Contract,CHEDDAR01
+YMILK002,Whole Milk 500ml,Quality Control,Supplier D,2025-03-02,11,172.45,1896.95,One-off,MILK002
+ZCHEDDAR01_B,Cheddar Cheese 200g,Sales,Supplier B,2024-09-28,97,71.29,6915.13,One-off,CHEDDAR01
+YBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier C,2024-11-26,76,206.8,15716.8,One-off,BUTTER01
+BUTTER02,Unsalted Butter 100g,Production,Supplier B,2025-04-16,69,159.29,10991.01,Contract,BUTTER02
+CREAM02_A,Light Cream 250ml,Production,Supplier C,2024-11-07,42,169.33,7111.86,One-off,CREAM02
+XCHEDDAR01_A,Cheddar Cheese 200g,Quality Control,Supplier D,2025-08-03,83,116.32,9654.56,One-off,CHEDDAR01
+MILK001,Whole Milk 1L,Procurement,Supplier D,2025-06-26,54,60.4,3261.6,One-off,MILK001
+XMILK002_A,Whole Milk 500ml,Sales,Supplier A,2025-08-27,97,106.03,10284.91,One-off,MILK002
+ZYOGURT02-X,Flavored Yogurt 150g,Production,Supplier A,2025-07-20,25,151.82,3795.5,Contract,YOGURT02
+YBUTTER02_A,Unsalted Butter 100g,Logistics,Supplier A,2024-10-10,98,98.77,9679.46,Contract,BUTTER02
+ZBUTTER01-X,Salted Butter 100g,Quality Control,Supplier B,2024-09-24,5,65.29,326.45,One-off,BUTTER01
+CHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier A,2025-04-24,65,153.28,9963.2,Contract,CHEDDAR02
+YOGURT01_B,Plain Yogurt 150g,Logistics,Supplier C,2025-01-17,43,228.56,9828.08,One-off,OGURT01
+YCREAM02,Light Cream 250ml,Quality Control,Supplier A,2025-01-17,77,220.56,16983.12,One-off,CREAM02
+YCREAM01-X,Heavy Cream 250ml,Procurement,Supplier B,2025-09-02,1,75.66,75.66,Contract,CREAM01
+ZYOGURT02,Flavored Yogurt 150g,Procurement,Supplier B,2025-07-04,6,55.71,334.26,Contract,YOGURT02
+ZBUTTER02,Unsalted Butter 100g,Quality Control,Supplier D,2025-06-30,57,173.7,9900.9,Contract,BUTTER02
+CREAM02,Light Cream 250ml,Logistics,Supplier A,2024-09-19,28,145.27,4067.56,Contract,CREAM02
+YBUTTER02,Unsalted Butter 100g,Quality Control,Supplier B,2025-05-23,45,170.4,7668.0,One-off,BUTTER02
+XYOGURT01_A,Plain Yogurt 150g,Sales,Supplier A,2024-11-23,5,140.01,700.05,Contract,YOGURT01
+ZCREAM01-X,Heavy Cream 250ml,Logistics,Supplier D,2025-03-09,81,115.09,9322.29,One-off,CREAM01
+YMILK002_A,Whole Milk 500ml,Quality Control,Supplier C,2024-12-29,56,79.33,4442.48,One-off,MILK002
+CHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier D,2024-12-07,36,224.9,8096.4,Contract,CHEDDAR01
+ZMILK002,Whole Milk 500ml,Quality Control,Supplier E,2025-03-16,36,127.72,4597.92,Contract,MILK002
+BUTTER01-Y,Salted Butter 100g,Logistics,Supplier A,2025-01-07,79,146.37,11563.23,Contract,BUTTER01
+CHEDDAR01_A,Cheddar Cheese 200g,Sales,Supplier A,2025-07-26,36,146.67,5280.12,One-off,CHEDDAR01
+YOGURT01-Y,Plain Yogurt 150g,Sales,Supplier D,2024-11-21,45,84.72,3812.4,One-off,OGURT01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Procurement,Supplier C,2025-06-01,72,207.76,14958.72,One-off,CHEDDAR01
+XCHEDDAR01_A,Cheddar Cheese 200g,Procurement,Supplier B,2025-02-15,29,191.37,5549.73,Contract,CHEDDAR01
+YCREAM02_A,Light Cream 250ml,Sales,Supplier C,2024-09-08,43,117.94,5071.42,One-off,CREAM02
+YOGURT01,Plain Yogurt 150g,Sales,Supplier A,2025-05-17,30,99.75,2992.5,One-off,OGURT01
+ZYOGURT02_B,Flavored Yogurt 150g,Sales,Supplier E,2024-12-31,67,175.75,11775.25,One-off,YOGURT02
+YMILK001-X,Whole Milk 1L,Logistics,Supplier A,2025-04-21,65,101.25,6581.25,Contract,MILK001
+ZCHEDDAR02_B,Cheddar Cheese 500g,Production,Supplier D,2025-08-24,36,211.91,7628.76,One-off,CHEDDAR02
+YYOGURT02-Y,Flavored Yogurt 150g,Production,Supplier B,2025-05-14,29,172.81,5011.49,One-off,YOGURT02
+YYOGURT02,Flavored Yogurt 150g,Quality Control,Supplier D,2025-08-30,60,122.91,7374.6,Contract,YOGURT02
+ZYOGURT02_A,Flavored Yogurt 150g,Procurement,Supplier D,2024-11-27,41,197.8,8109.8,One-off,YOGURT02
+XCHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier C,2025-05-12,68,75.04,5102.72,Contract,CHEDDAR01
+CREAM01,Heavy Cream 250ml,Sales,Supplier B,2024-09-09,43,52.53,2258.79,One-off,CREAM01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Sales,Supplier C,2024-10-08,6,141.91,851.46,One-off,CHEDDAR01
+CHEDDAR01,Cheddar Cheese 200g,Procurement,Supplier A,2025-03-19,80,173.89,13911.2,One-off,CHEDDAR01
+XBUTTER01_A,Salted Butter 100g,Quality Control,Supplier A,2024-10-07,15,133.48,2002.2,One-off,BUTTER01
+XBUTTER01_A,Salted Butter 100g,Quality Control,Supplier E,2025-07-15,24,137.43,3298.32,Contract,BUTTER01
+YCREAM02_A,Light Cream 250ml,Sales,Supplier C,2025-05-28,35,122.71,4294.85,Contract,CREAM02
+ZMILK002_B,Whole Milk 500ml,Quality Control,Supplier C,2025-06-13,23,110.05,2531.15,One-off,MILK002
+XCHEDDAR01_B,Cheddar Cheese 200g,Logistics,Supplier A,2024-12-18,42,162.42,6821.64,One-off,CHEDDAR01
+YOGURT01_A,Plain Yogurt 150g,Production,Supplier B,2024-09-27,96,145.41,13959.36,One-off,OGURT01
+YCREAM01,Heavy Cream 250ml,Production,Supplier B,2025-04-20,53,190.92,10118.76,One-off,CREAM01
+XCREAM01_A,Heavy Cream 250ml,Procurement,Supplier D,2025-02-17,22,67.13,1476.86,One-off,CREAM01
+YCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier D,2025-04-08,12,214.53,2574.36,One-off,CHEDDAR01
+ZCHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier A,2025-05-15,91,80.84,7356.44,Contract,CHEDDAR02
+YOGURT01_B,Plain Yogurt 150g,Quality Control,Supplier D,2025-03-06,16,237.6,3801.6,One-off,OGURT01
+XMILK001-Y,Whole Milk 1L,Procurement,Supplier A,2025-04-09,29,171.71,4979.59,Contract,MILK001
+YBUTTER01,Salted Butter 100g,Quality Control,Supplier C,2025-06-14,17,119.7,2034.9,One-off,BUTTER01
+BUTTER01_B,Salted Butter 100g,Procurement,Supplier C,2025-08-09,72,201.47,14505.84,Contract,BUTTER01
+YOGURT01,Plain Yogurt 150g,Sales,Supplier D,2025-02-07,79,157.03,12405.37,One-off,OGURT01
+CHEDDAR02,Cheddar Cheese 500g,Production,Supplier C,2025-06-16,64,117.6,7526.4,One-off,CHEDDAR02
+ZMILK002,Whole Milk 500ml,Logistics,Supplier D,2025-05-11,18,102.29,1841.22,Contract,MILK002
+XMILK001-Y,Whole Milk 1L,Sales,Supplier D,2025-04-08,20,53.05,1061.0,Contract,MILK001
+XCHEDDAR01-Y,Cheddar Cheese 200g,Quality Control,Supplier E,2025-04-13,22,101.61,2235.42,Contract,CHEDDAR01
+YOGURT02,Flavored Yogurt 150g,Production,Supplier B,2025-05-29,7,53.7,375.9,One-off,OGURT02
+ZMILK001-X,Whole Milk 1L,Logistics,Supplier D,2025-03-13,66,89.57,5911.62,One-off,MILK001
+YMILK002_B,Whole Milk 500ml,Production,Supplier B,2024-09-18,82,219.39,17989.98,One-off,MILK002
+XMILK001-Y,Whole Milk 1L,Logistics,Supplier E,2025-06-16,86,66.02,5677.72,Contract,MILK001
+ZYOGURT02_A,Flavored Yogurt 150g,Procurement,Supplier E,2024-12-17,26,126.54,3290.04,Contract,YOGURT02
+XCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier A,2025-01-18,14,112.31,1572.34,One-off,CHEDDAR01
+YBUTTER02_B,Unsalted Butter 100g,Logistics,Supplier E,2025-04-13,20,167.63,3352.6,Contract,BUTTER02
+ZCHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier C,2024-10-06,60,227.81,13668.6,Contract,CHEDDAR02
+BUTTER01,Salted Butter 100g,Quality Control,Supplier B,2025-06-12,99,165.15,16349.85,Contract,BUTTER01
+YBUTTER02,Unsalted Butter 100g,Procurement,Supplier E,2025-04-04,80,61.74,4939.2,One-off,BUTTER02
+XMILK001_A,Whole Milk 1L,Logistics,Supplier C,2024-10-21,32,120.76,3864.32,Contract,MILK001
+XCREAM01,Heavy Cream 250ml,Logistics,Supplier C,2024-10-13,5,50.8,254.0,One-off,CREAM01
+YBUTTER02_A,Unsalted Butter 100g,Sales,Supplier C,2025-03-07,77,180.07,13865.39,One-off,BUTTER02
+XYOGURT01,Plain Yogurt 150g,Procurement,Supplier E,2024-09-18,84,61.19,5139.96,Contract,YOGURT01
+YBUTTER01,Salted Butter 100g,Production,Supplier D,2025-05-14,66,188.37,12432.42,Contract,BUTTER01
+YMILK002_A,Whole Milk 500ml,Sales,Supplier B,2024-11-29,12,245.61,2947.32,Contract,MILK002
+ZCHEDDAR01_B,Cheddar Cheese 200g,Sales,Supplier A,2025-08-02,81,81.19,6576.39,One-off,CHEDDAR01
+BUTTER01-Y,Salted Butter 100g,Quality Control,Supplier B,2025-06-28,69,144.05,9939.45,Contract,BUTTER01
+BUTTER02,Unsalted Butter 100g,Production,Supplier E,2025-06-29,66,94.88,6262.08,Contract,BUTTER02
+YOGURT02-Y,Flavored Yogurt 150g,Logistics,Supplier D,2025-06-08,91,64.87,5903.17,One-off,OGURT02
+XYOGURT02,Flavored Yogurt 150g,Procurement,Supplier C,2025-06-29,42,169.41,7115.22,One-off,YOGURT02
+XBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier B,2024-12-06,98,218.68,21430.64,One-off,BUTTER01
+YBUTTER01_A,Salted Butter 100g,Procurement,Supplier C,2025-07-08,88,156.57,13778.16,Contract,BUTTER01
+YYOGURT02,Flavored Yogurt 150g,Logistics,Supplier A,2025-03-15,85,119.83,10185.55,Contract,YOGURT02
+ZMILK001_A,Whole Milk 1L,Production,Supplier B,2025-03-06,58,81.98,4754.84,One-off,MILK001
+YCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier A,2025-08-26,100,92.06,9206.0,Contract,CHEDDAR01
+ZMILK001-Y,Whole Milk 1L,Production,Supplier A,2025-03-07,68,68.4,4651.2,Contract,MILK001
+ZCREAM02_A,Light Cream 250ml,Logistics,Supplier E,2024-11-14,32,210.02,6720.64,Contract,CREAM02
+CHEDDAR01,Cheddar Cheese 200g,Procurement,Supplier E,2025-03-13,69,225.53,15561.57,One-off,CHEDDAR01
+YCHEDDAR01_A,Cheddar Cheese 200g,Production,Supplier B,2025-06-18,48,61.6,2956.8,Contract,CHEDDAR01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Quality Control,Supplier D,2025-05-17,39,115.85,4518.15,Contract,CHEDDAR01
+CHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier C,2024-12-24,11,109.01,1199.11,One-off,CHEDDAR01
+BUTTER02,Unsalted Butter 100g,Quality Control,Supplier C,2025-04-10,50,100.36,5018.0,One-off,BUTTER02
+XCREAM01_B,Heavy Cream 250ml,Procurement,Supplier A,2025-01-24,64,174.16,11146.24,Contract,CREAM01
+ZCHEDDAR01,Cheddar Cheese 200g,Production,Supplier C,2025-06-18,36,110.01,3960.36,Contract,CHEDDAR01
+ZCREAM02-X,Light Cream 250ml,Production,Supplier D,2025-03-19,12,238.99,2867.88,One-off,CREAM02
+YMILK001_A,Whole Milk 1L,Quality Control,Supplier B,2025-02-26,1,225.58,225.58,Contract,MILK001
+ZBUTTER01_B,Salted Butter 100g,Sales,Supplier A,2025-02-13,26,193.63,5034.38,Contract,BUTTER01
+XCREAM02-X,Light Cream 250ml,Quality Control,Supplier B,2025-08-26,86,118.24,10168.64,One-off,CREAM02
+YCREAM01_A,Heavy Cream 250ml,Logistics,Supplier D,2025-02-28,55,163.16,8973.8,Contract,CREAM01
+YBUTTER01-Y,Salted Butter 100g,Logistics,Supplier D,2025-08-04,13,103.55,1346.15,Contract,BUTTER01
+XBUTTER02_A,Unsalted Butter 100g,Sales,Supplier A,2024-11-19,74,134.66,9964.84,Contract,BUTTER02
+CREAM02-X,Light Cream 250ml,Production,Supplier E,2025-01-17,74,106.31,7866.94,Contract,CREAM02
+XMILK001,Whole Milk 1L,Sales,Supplier C,2024-11-09,54,181.84,9819.36,One-off,MILK001
+XBUTTER02_A,Unsalted Butter 100g,Logistics,Supplier E,2025-06-18,84,109.92,9233.28,One-off,BUTTER02
+YBUTTER02,Unsalted Butter 100g,Sales,Supplier B,2025-07-04,97,207.22,20100.34,One-off,BUTTER02
+YOGURT01,Plain Yogurt 150g,Sales,Supplier A,2025-06-01,53,145.5,7711.5,Contract,OGURT01
+YCREAM01,Heavy Cream 250ml,Procurement,Supplier C,2025-02-06,96,148.97,14301.12,One-off,CREAM01
+YCHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier A,2025-03-06,75,238.17,17862.75,One-off,CHEDDAR02
+XCREAM01-Y,Heavy Cream 250ml,Logistics,Supplier D,2024-09-05,92,186.16,17126.72,Contract,CREAM01
+XMILK002,Whole Milk 500ml,Production,Supplier D,2024-11-20,51,50.44,2572.44,Contract,MILK002
+ZMILK001-X,Whole Milk 1L,Logistics,Supplier A,2024-12-09,77,104.02,8009.54,Contract,MILK001
+XCREAM02-Y,Light Cream 250ml,Production,Supplier B,2025-04-07,91,110.36,10042.76,Contract,CREAM02
+XYOGURT02,Flavored Yogurt 150g,Sales,Supplier E,2025-07-15,15,189.33,2839.95,One-off,YOGURT02
+ZCREAM02_B,Light Cream 250ml,Sales,Supplier C,2024-12-17,80,63.47,5077.6,Contract,CREAM02
+YMILK002_A,Whole Milk 500ml,Logistics,Supplier E,2024-12-23,96,72.03,6914.88,One-off,MILK002
+XYOGURT01,Plain Yogurt 150g,Production,Supplier B,2024-11-08,12,77.92,935.04,Contract,YOGURT01
+XYOGURT01-X,Plain Yogurt 150g,Logistics,Supplier B,2024-10-25,99,245.67,24321.33,Contract,YOGURT01
+CHEDDAR01-Y,Cheddar Cheese 200g,Quality Control,Supplier D,2025-01-22,94,92.99,8741.06,One-off,CHEDDAR01
+CHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier C,2025-07-12,63,129.51,8159.13,One-off,CHEDDAR02
+ZYOGURT01-X,Plain Yogurt 150g,Sales,Supplier E,2024-11-15,52,81.7,4248.4,One-off,YOGURT01
+ZCREAM02,Light Cream 250ml,Production,Supplier E,2024-12-18,7,246.16,1723.12,Contract,CREAM02
+BUTTER01-Y,Salted Butter 100g,Logistics,Supplier D,2025-06-29,2,141.61,283.22,One-off,BUTTER01
+ZMILK002_B,Whole Milk 500ml,Procurement,Supplier B,2025-06-12,66,183.06,12081.96,One-off,MILK002
+XBUTTER02_B,Unsalted Butter 100g,Logistics,Supplier A,2025-06-07,96,120.34,11552.64,Contract,BUTTER02
+ZMILK001_A,Whole Milk 1L,Production,Supplier B,2025-05-26,35,203.35,7117.25,Contract,MILK001
+XMILK001-X,Whole Milk 1L,Procurement,Supplier D,2024-10-28,2,86.03,172.06,Contract,MILK001
+YBUTTER01,Salted Butter 100g,Sales,Supplier C,2024-12-02,82,78.89,6468.98,One-off,BUTTER01
+YBUTTER02-X,Unsalted Butter 100g,Procurement,Supplier D,2024-09-09,11,121.74,1339.14,One-off,BUTTER02
+CREAM02-Y,Light Cream 250ml,Procurement,Supplier D,2025-05-26,16,93.61,1497.76,Contract,CREAM02
+XYOGURT02-X,Flavored Yogurt 150g,Procurement,Supplier B,2025-02-01,95,206.01,19570.95,Contract,YOGURT02
+YBUTTER02-X,Unsalted Butter 100g,Quality Control,Supplier B,2024-11-07,32,59.28,1896.96,Contract,BUTTER02
+YMILK001-Y,Whole Milk 1L,Quality Control,Supplier A,2025-05-23,27,166.62,4498.74,Contract,MILK001
+YCREAM02,Light Cream 250ml,Procurement,Supplier A,2025-06-16,53,224.25,11885.25,One-off,CREAM02
+YYOGURT01,Plain Yogurt 150g,Logistics,Supplier A,2025-06-05,63,84.12,5299.56,Contract,YOGURT01
+XCREAM02,Light Cream 250ml,Quality Control,Supplier E,2025-04-30,55,136.3,7496.5,One-off,CREAM02
+ZMILK002,Whole Milk 500ml,Logistics,Supplier C,2024-12-29,27,68.5,1849.5,Contract,MILK002
+ZMILK001_A,Whole Milk 1L,Procurement,Supplier D,2025-08-21,27,70.41,1901.07,Contract,MILK001
+ZYOGURT01,Plain Yogurt 150g,Quality Control,Supplier C,2025-01-19,67,230.14,15419.38,One-off,YOGURT01
+ZCREAM01,Heavy Cream 250ml,Quality Control,Supplier A,2024-10-28,72,70.37,5066.64,One-off,CREAM01
+XBUTTER02_A,Unsalted Butter 100g,Procurement,Supplier C,2025-07-02,42,178.72,7506.24,Contract,BUTTER02
+CREAM02-Y,Light Cream 250ml,Quality Control,Supplier D,2025-05-07,48,86.0,4128.0,Contract,CREAM02
+ZMILK002_B,Whole Milk 500ml,Procurement,Supplier C,2025-05-06,45,88.66,3989.7,Contract,MILK002
+YCREAM01-X,Heavy Cream 250ml,Sales,Supplier B,2025-03-04,25,50.68,1267.0,One-off,CREAM01
+XBUTTER01-Y,Salted Butter 100g,Sales,Supplier C,2024-11-24,35,222.84,7799.4,Contract,BUTTER01
+YYOGURT01_A,Plain Yogurt 150g,Production,Supplier A,2025-05-28,63,79.37,5000.31,One-off,YOGURT01
+ZCREAM02-X,Light Cream 250ml,Sales,Supplier D,2025-04-15,86,72.02,6193.72,One-off,CREAM02
+ZMILK001,Whole Milk 1L,Logistics,Supplier A,2025-02-20,25,68.35,1708.75,One-off,MILK001
+YCREAM02,Light Cream 250ml,Production,Supplier E,2024-12-16,64,214.55,13731.2,Contract,CREAM02
+YCHEDDAR02_B,Cheddar Cheese 500g,Logistics,Supplier D,2025-04-26,98,124.45,12196.1,Contract,CHEDDAR02
+MILK001_A,Whole Milk 1L,Procurement,Supplier A,2025-02-05,40,58.03,2321.2,Contract,MILK001
+CHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier A,2024-09-29,28,139.49,3905.72,Contract,CHEDDAR02
+ZYOGURT02-X,Flavored Yogurt 150g,Procurement,Supplier A,2025-07-13,42,52.1,2188.2,Contract,YOGURT02
+ZBUTTER02_B,Unsalted Butter 100g,Sales,Supplier A,2025-01-11,8,226.76,1814.08,Contract,BUTTER02
+ZCREAM02,Light Cream 250ml,Quality Control,Supplier B,2025-04-02,55,164.19,9030.45,Contract,CREAM02
+XYOGURT02_A,Flavored Yogurt 150g,Production,Supplier E,2025-07-27,41,141.0,5781.0,One-off,YOGURT02
+ZBUTTER02_B,Unsalted Butter 100g,Production,Supplier E,2025-08-12,46,230.4,10598.4,Contract,BUTTER02
+YYOGURT02,Flavored Yogurt 150g,Procurement,Supplier C,2024-12-15,89,68.58,6103.62,Contract,YOGURT02
+ZBUTTER01_A,Salted Butter 100g,Sales,Supplier E,2025-02-21,19,188.69,3585.11,Contract,BUTTER01
+ZBUTTER01-Y,Salted Butter 100g,Sales,Supplier A,2024-11-24,98,133.81,13113.38,One-off,BUTTER01
+XBUTTER02-Y,Unsalted Butter 100g,Logistics,Supplier D,2024-11-26,9,131.47,1183.23,One-off,BUTTER02
+XCHEDDAR01-X,Cheddar Cheese 200g,Logistics,Supplier E,2025-04-17,9,117.47,1057.23,Contract,CHEDDAR01
+YBUTTER02,Unsalted Butter 100g,Logistics,Supplier C,2025-01-28,12,195.76,2349.12,Contract,BUTTER02
+ZCREAM02,Light Cream 250ml,Procurement,Supplier E,2024-10-04,9,165.06,1485.54,Contract,CREAM02
+YCHEDDAR01-Y,Cheddar Cheese 200g,Sales,Supplier A,2025-07-22,2,231.13,462.26,One-off,CHEDDAR01
+YCREAM01,Heavy Cream 250ml,Logistics,Supplier A,2025-08-17,14,106.54,1491.56,Contract,CREAM01
+BUTTER02_A,Unsalted Butter 100g,Production,Supplier E,2025-04-16,85,186.33,15838.05,Contract,BUTTER02
+XMILK002,Whole Milk 500ml,Sales,Supplier E,2025-03-26,93,164.8,15326.4,Contract,MILK002
+CHEDDAR02,Cheddar Cheese 500g,Production,Supplier A,2024-10-30,25,176.59,4414.75,One-off,CHEDDAR02
+CREAM01_A,Heavy Cream 250ml,Production,Supplier A,2025-04-15,95,210.17,19966.15,Contract,CREAM01
+YCHEDDAR01_A,Cheddar Cheese 200g,Quality Control,Supplier B,2025-03-06,60,176.41,10584.6,Contract,CHEDDAR01
+CREAM02_A,Light Cream 250ml,Sales,Supplier D,2025-05-14,15,145.73,2185.95,One-off,CREAM02
+XMILK002_A,Whole Milk 500ml,Production,Supplier C,2025-01-05,39,133.85,5220.15,Contract,MILK002
+CREAM02_B,Light Cream 250ml,Logistics,Supplier D,2025-05-24,31,206.3,6395.3,One-off,CREAM02
+ZMILK002_A,Whole Milk 500ml,Sales,Supplier A,2025-05-31,7,159.22,1114.54,One-off,MILK002
+ZMILK001-Y,Whole Milk 1L,Production,Supplier D,2025-01-28,39,120.48,4698.72,Contract,MILK001
+XBUTTER01,Salted Butter 100g,Quality Control,Supplier A,2025-07-20,32,117.73,3767.36,Contract,BUTTER01
+YOGURT01,Plain Yogurt 150g,Production,Supplier B,2025-06-04,3,52.31,156.93,One-off,OGURT01
+XMILK001,Whole Milk 1L,Production,Supplier B,2025-03-08,1,168.05,168.05,Contract,MILK001
+YYOGURT02-X,Flavored Yogurt 150g,Production,Supplier C,2025-01-24,57,117.19,6679.83,Contract,YOGURT02
+YMILK001-X,Whole Milk 1L,Production,Supplier C,2025-07-16,82,103.38,8477.16,Contract,MILK001
+YCHEDDAR01_A,Cheddar Cheese 200g,Quality Control,Supplier C,2024-09-18,9,225.44,2028.96,One-off,CHEDDAR01
+YBUTTER01-Y,Salted Butter 100g,Production,Supplier E,2025-02-10,82,129.69,10634.58,One-off,BUTTER01
+XBUTTER02,Unsalted Butter 100g,Production,Supplier A,2025-07-13,48,185.42,8900.16,One-off,BUTTER02
+XCREAM02_B,Light Cream 250ml,Sales,Supplier D,2025-02-13,26,187.26,4868.76,One-off,CREAM02
+MILK002,Whole Milk 500ml,Sales,Supplier A,2024-12-18,50,160.7,8035.0,One-off,MILK002
+XMILK001-Y,Whole Milk 1L,Sales,Supplier C,2024-11-09,35,154.27,5399.45,Contract,MILK001
+YBUTTER01,Salted Butter 100g,Procurement,Supplier A,2025-02-16,37,103.06,3813.22,One-off,BUTTER01
+CREAM01,Heavy Cream 250ml,Procurement,Supplier E,2025-01-01,53,119.04,6309.12,One-off,CREAM01
+YMILK001-Y,Whole Milk 1L,Sales,Supplier D,2024-12-27,90,190.87,17178.3,One-off,MILK001
+ZCREAM02,Light Cream 250ml,Procurement,Supplier B,2024-12-23,25,224.7,5617.5,One-off,CREAM02
+XBUTTER02-Y,Unsalted Butter 100g,Procurement,Supplier D,2025-05-05,18,121.68,2190.24,Contract,BUTTER02
+CHEDDAR02_A,Cheddar Cheese 500g,Sales,Supplier A,2024-11-07,74,195.32,14453.68,Contract,CHEDDAR02
+YCREAM01,Heavy Cream 250ml,Quality Control,Supplier B,2024-12-14,65,104.27,6777.55,One-off,CREAM01
+ZYOGURT01,Plain Yogurt 150g,Sales,Supplier C,2025-03-30,29,201.05,5830.45,One-off,YOGURT01
+XYOGURT02-X,Flavored Yogurt 150g,Logistics,Supplier E,2024-12-08,59,78.59,4636.81,Contract,YOGURT02
+YYOGURT02_B,Flavored Yogurt 150g,Production,Supplier A,2024-11-25,69,96.51,6659.19,Contract,YOGURT02
+ZCREAM02_B,Light Cream 250ml,Logistics,Supplier A,2025-01-28,60,190.26,11415.6,Contract,CREAM02
+ZCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier C,2025-05-25,35,68.64,2402.4,Contract,CHEDDAR01
+YCHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier A,2025-03-05,26,234.64,6100.64,Contract,CHEDDAR01
+XBUTTER01_A,Salted Butter 100g,Quality Control,Supplier A,2024-10-19,36,127.82,4601.52,Contract,BUTTER01
+ZCHEDDAR02_B,Cheddar Cheese 500g,Procurement,Supplier A,2024-12-11,73,158.06,11538.38,Contract,CHEDDAR02
+XBUTTER02_B,Unsalted Butter 100g,Production,Supplier A,2025-04-19,68,238.69,16230.92,Contract,BUTTER02
+YYOGURT02-Y,Flavored Yogurt 150g,Quality Control,Supplier D,2025-08-21,29,146.57,4250.53,Contract,YOGURT02
+ZMILK001-Y,Whole Milk 1L,Logistics,Supplier B,2024-10-28,2,180.71,361.42,One-off,MILK001
+ZYOGURT01,Plain Yogurt 150g,Logistics,Supplier C,2025-04-30,30,140.39,4211.7,One-off,YOGURT01
+YYOGURT01_A,Plain Yogurt 150g,Production,Supplier A,2025-02-18,90,204.71,18423.9,One-off,YOGURT01
+YOGURT02-Y,Flavored Yogurt 150g,Logistics,Supplier E,2025-07-18,71,52.4,3720.4,One-off,OGURT02
+XCREAM02,Light Cream 250ml,Quality Control,Supplier E,2024-10-14,39,199.97,7798.83,One-off,CREAM02
+YBUTTER02-Y,Unsalted Butter 100g,Sales,Supplier E,2025-07-20,56,105.68,5918.08,Contract,BUTTER02
+MILK001_A,Whole Milk 1L,Quality Control,Supplier E,2024-11-21,88,84.23,7412.24,One-off,MILK001
+ZBUTTER02-X,Unsalted Butter 100g,Quality Control,Supplier D,2025-07-30,94,84.92,7982.48,One-off,BUTTER02
+ZCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier E,2025-01-25,15,237.82,3567.3,One-off,CHEDDAR01
+ZYOGURT02_A,Flavored Yogurt 150g,Sales,Supplier A,2024-10-25,100,236.69,23669.0,One-off,YOGURT02
+ZCREAM01,Heavy Cream 250ml,Sales,Supplier C,2025-04-09,67,172.25,11540.75,One-off,CREAM01
+CHEDDAR01,Cheddar Cheese 200g,Sales,Supplier E,2024-11-23,66,177.08,11687.28,Contract,CHEDDAR01
+YCHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier E,2025-04-17,81,98.86,8007.66,One-off,CHEDDAR01
+ZMILK002-Y,Whole Milk 500ml,Logistics,Supplier A,2024-11-08,98,210.11,20590.78,Contract,MILK002
+YMILK001_B,Whole Milk 1L,Procurement,Supplier C,2025-07-21,43,214.55,9225.65,One-off,MILK001
+ZMILK002_A,Whole Milk 500ml,Quality Control,Supplier A,2025-05-03,74,121.7,9005.8,Contract,MILK002
+YMILK002_A,Whole Milk 500ml,Quality Control,Supplier D,2025-06-03,42,168.91,7094.22,One-off,MILK002
+ZCHEDDAR01-X,Cheddar Cheese 200g,Production,Supplier B,2025-06-19,85,165.75,14088.75,Contract,CHEDDAR01
+ZCHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier D,2025-02-10,20,223.12,4462.4,One-off,CHEDDAR02
+CREAM02,Light Cream 250ml,Sales,Supplier A,2025-04-08,58,114.71,6653.18,Contract,CREAM02
+YMILK001,Whole Milk 1L,Sales,Supplier B,2024-10-01,20,230.04,4600.8,Contract,MILK001
+XBUTTER02,Unsalted Butter 100g,Sales,Supplier A,2025-03-03,9,218.53,1966.77,Contract,BUTTER02
+YBUTTER01_B,Salted Butter 100g,Procurement,Supplier D,2024-10-24,14,168.35,2356.9,Contract,BUTTER01
+XCHEDDAR01_A,Cheddar Cheese 200g,Procurement,Supplier C,2025-05-16,13,146.04,1898.52,Contract,CHEDDAR01
+YCREAM01,Heavy Cream 250ml,Quality Control,Supplier D,2025-03-21,29,197.44,5725.76,Contract,CREAM01
+YOGURT02,Flavored Yogurt 150g,Production,Supplier E,2024-12-07,13,76.0,988.0,One-off,OGURT02
+XYOGURT01-X,Plain Yogurt 150g,Sales,Supplier B,2025-01-04,21,247.59,5199.39,Contract,YOGURT01
+XCREAM02_B,Light Cream 250ml,Production,Supplier C,2024-09-30,32,196.9,6300.8,One-off,CREAM02
+YBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier E,2025-03-12,64,217.41,13914.24,One-off,BUTTER01
+YOGURT01_A,Plain Yogurt 150g,Production,Supplier E,2025-05-24,18,238.35,4290.3,One-off,OGURT01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Sales,Supplier C,2024-09-30,51,191.23,9752.73,Contract,CHEDDAR01
+CHEDDAR02-X,Cheddar Cheese 500g,Logistics,Supplier D,2025-06-29,60,137.56,8253.6,One-off,CHEDDAR02
+YMILK002-X,Whole Milk 500ml,Logistics,Supplier E,2025-03-22,57,119.06,6786.42,One-off,MILK002
+CHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier B,2024-10-17,53,178.36,9453.08,Contract,CHEDDAR02
+XMILK002-X,Whole Milk 500ml,Sales,Supplier B,2025-07-04,88,235.47,20721.36,Contract,MILK002
+CHEDDAR01-Y,Cheddar Cheese 200g,Logistics,Supplier D,2024-09-29,10,120.18,1201.8,Contract,CHEDDAR01
+MILK001_A,Whole Milk 1L,Sales,Supplier E,2025-09-01,49,153.63,7527.87,Contract,MILK001
+XBUTTER02,Unsalted Butter 100g,Procurement,Supplier B,2025-05-04,18,88.85,1599.3,One-off,BUTTER02
+YCHEDDAR02_A,Cheddar Cheese 500g,Sales,Supplier E,2025-02-23,2,123.58,247.16,One-off,CHEDDAR02
+YYOGURT02-X,Flavored Yogurt 150g,Procurement,Supplier C,2025-03-12,2,55.14,110.28,Contract,YOGURT02
+XCHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier B,2025-08-05,71,178.51,12674.21,One-off,CHEDDAR01
+MILK002,Whole Milk 500ml,Sales,Supplier B,2025-04-19,81,148.23,12006.63,Contract,MILK002
+CREAM02-Y,Light Cream 250ml,Quality Control,Supplier A,2024-09-08,22,52.98,1165.56,Contract,CREAM02
+YOGURT02,Flavored Yogurt 150g,Production,Supplier D,2025-02-09,27,154.79,4179.33,One-off,OGURT02
+ZCREAM01,Heavy Cream 250ml,Procurement,Supplier E,2024-11-06,7,162.88,1140.16,Contract,CREAM01
+ZYOGURT01_B,Plain Yogurt 150g,Sales,Supplier A,2025-04-23,4,51.3,205.2,One-off,YOGURT01
+XBUTTER02-Y,Unsalted Butter 100g,Logistics,Supplier E,2025-02-28,13,191.13,2484.69,Contract,BUTTER02
+YOGURT01_B,Plain Yogurt 150g,Sales,Supplier B,2025-08-20,95,211.37,20080.15,Contract,OGURT01
+YMILK002-X,Whole Milk 500ml,Logistics,Supplier A,2025-04-15,37,170.28,6300.36,Contract,MILK002
+XCHEDDAR02-X,Cheddar Cheese 500g,Production,Supplier B,2025-04-26,63,221.87,13977.81,One-off,CHEDDAR02
+CREAM01-Y,Heavy Cream 250ml,Logistics,Supplier B,2024-09-27,94,60.5,5687.0,One-off,CREAM01
+YCHEDDAR02,Cheddar Cheese 500g,Sales,Supplier A,2025-02-20,3,208.7,626.1,One-off,CHEDDAR02
+ZCHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier B,2025-06-08,12,135.39,1624.68,One-off,CHEDDAR02
+ZYOGURT02,Flavored Yogurt 150g,Quality Control,Supplier A,2025-06-04,100,63.76,6376.0,One-off,YOGURT02
+ZMILK002-X,Whole Milk 500ml,Procurement,Supplier D,2025-08-09,60,85.22,5113.2,One-off,MILK002
+BUTTER01,Salted Butter 100g,Procurement,Supplier D,2025-04-20,97,245.44,23807.68,Contract,BUTTER01
+YCREAM02_B,Light Cream 250ml,Sales,Supplier C,2025-03-14,57,178.99,10202.43,One-off,CREAM02
+MILK002,Whole Milk 500ml,Sales,Supplier C,2025-05-25,3,100.33,300.99,Contract,MILK002
+XBUTTER01,Salted Butter 100g,Logistics,Supplier A,2024-12-25,45,189.76,8539.2,Contract,BUTTER01
+ZCHEDDAR02-Y,Cheddar Cheese 500g,Procurement,Supplier A,2025-06-06,85,248.28,21103.8,Contract,CHEDDAR02
+YBUTTER02_A,Unsalted Butter 100g,Sales,Supplier D,2025-01-25,23,124.72,2868.56,One-off,BUTTER02
+CREAM01-Y,Heavy Cream 250ml,Logistics,Supplier E,2024-09-11,68,105.64,7183.52,One-off,CREAM01
+XCHEDDAR01-Y,Cheddar Cheese 200g,Logistics,Supplier D,2024-11-27,16,87.69,1403.04,Contract,CHEDDAR01
+YOGURT01,Plain Yogurt 150g,Logistics,Supplier D,2025-03-02,24,59.37,1424.88,Contract,OGURT01
+ZCREAM01-X,Heavy Cream 250ml,Logistics,Supplier D,2025-02-28,9,178.94,1610.46,Contract,CREAM01
+ZCHEDDAR01_A,Cheddar Cheese 200g,Sales,Supplier D,2024-09-16,45,155.02,6975.9,One-off,CHEDDAR01
+YCHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier D,2025-03-24,91,189.99,17289.09,One-off,CHEDDAR02
+CHEDDAR02-Y,Cheddar Cheese 500g,Logistics,Supplier D,2025-02-28,71,66.83,4744.93,Contract,CHEDDAR02
+YYOGURT02,Flavored Yogurt 150g,Sales,Supplier A,2024-09-18,86,221.48,19047.28,Contract,YOGURT02
+YBUTTER01,Salted Butter 100g,Sales,Supplier E,2025-01-06,90,178.01,16020.9,Contract,BUTTER01
+YOGURT01-X,Plain Yogurt 150g,Procurement,Supplier E,2024-10-19,94,187.88,17660.72,One-off,OGURT01
+MILK001-Y,Whole Milk 1L,Procurement,Supplier C,2025-08-24,23,149.07,3428.61,One-off,MILK001
+XYOGURT02-X,Flavored Yogurt 150g,Quality Control,Supplier C,2025-05-15,75,172.22,12916.5,Contract,YOGURT02
+BUTTER02-X,Unsalted Butter 100g,Sales,Supplier E,2025-08-20,99,162.08,16045.92,One-off,BUTTER02
+YCREAM01,Heavy Cream 250ml,Sales,Supplier C,2024-10-31,64,124.05,7939.2,One-off,CREAM01
+YCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier B,2024-10-19,35,209.36,7327.6,One-off,CHEDDAR02
+ZBUTTER02_A,Unsalted Butter 100g,Procurement,Supplier C,2025-03-04,12,133.67,1604.04,Contract,BUTTER02
+YYOGURT02,Flavored Yogurt 150g,Sales,Supplier D,2025-04-24,78,122.23,9533.94,One-off,YOGURT02
+CREAM02,Light Cream 250ml,Procurement,Supplier D,2025-08-11,3,191.82,575.46,Contract,CREAM02
+YCHEDDAR01,Cheddar Cheese 200g,Production,Supplier A,2024-11-11,74,221.46,16388.04,One-off,CHEDDAR01
+ZBUTTER01-Y,Salted Butter 100g,Production,Supplier D,2025-05-20,71,156.76,11129.96,One-off,BUTTER01
+ZYOGURT01_B,Plain Yogurt 150g,Procurement,Supplier A,2025-04-02,25,77.95,1948.75,Contract,YOGURT01
+XCREAM01,Heavy Cream 250ml,Sales,Supplier E,2025-04-18,49,99.45,4873.05,One-off,CREAM01
+CREAM02,Light Cream 250ml,Logistics,Supplier E,2025-05-23,36,61.6,2217.6,Contract,CREAM02
+YMILK001-Y,Whole Milk 1L,Logistics,Supplier C,2025-08-30,52,87.35,4542.2,One-off,MILK001
+CHEDDAR01,Cheddar Cheese 200g,Procurement,Supplier B,2025-07-09,95,127.15,12079.25,One-off,CHEDDAR01
+ZCHEDDAR02,Cheddar Cheese 500g,Production,Supplier C,2025-06-04,97,180.55,17513.35,Contract,CHEDDAR02
+ZMILK001_A,Whole Milk 1L,Quality Control,Supplier A,2025-04-04,69,210.58,14530.02,One-off,MILK001
+MILK002-X,Whole Milk 500ml,Logistics,Supplier A,2024-10-22,72,198.49,14291.28,Contract,MILK002
+CREAM01-X,Heavy Cream 250ml,Sales,Supplier C,2024-11-29,91,62.39,5677.49,One-off,CREAM01
+XBUTTER01,Salted Butter 100g,Production,Supplier C,2025-02-04,5,65.39,326.95,Contract,BUTTER01
+YBUTTER02,Unsalted Butter 100g,Procurement,Supplier B,2025-01-21,38,220.51,8379.38,Contract,BUTTER02
+ZMILK002,Whole Milk 500ml,Procurement,Supplier D,2025-04-22,18,142.45,2564.1,Contract,MILK002
+MILK001_B,Whole Milk 1L,Logistics,Supplier C,2025-06-04,93,74.16,6896.88,One-off,MILK001
+MILK001,Whole Milk 1L,Production,Supplier A,2025-07-08,49,94.96,4653.04,Contract,MILK001
+ZMILK001-X,Whole Milk 1L,Logistics,Supplier E,2024-12-20,54,244.42,13198.68,Contract,MILK001
+XYOGURT02,Flavored Yogurt 150g,Logistics,Supplier A,2025-07-09,54,177.76,9599.04,Contract,YOGURT02
+XMILK002,Whole Milk 500ml,Production,Supplier E,2024-10-21,14,83.4,1167.6,One-off,MILK002
+XMILK001_A,Whole Milk 1L,Procurement,Supplier E,2024-10-06,71,161.42,11460.82,One-off,MILK001
+XMILK001,Whole Milk 1L,Logistics,Supplier B,2024-10-17,29,210.91,6116.39,One-off,MILK001
+ZMILK002_A,Whole Milk 500ml,Procurement,Supplier B,2025-08-24,99,108.22,10713.78,One-off,MILK002
+YCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier B,2025-02-13,46,123.75,5692.5,One-off,CHEDDAR01
+ZYOGURT01,Plain Yogurt 150g,Procurement,Supplier D,2024-10-13,16,215.93,3454.88,Contract,YOGURT01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Quality Control,Supplier B,2025-01-22,22,221.87,4881.14,One-off,CHEDDAR01
+YOGURT01,Plain Yogurt 150g,Sales,Supplier E,2025-02-21,95,122.92,11677.4,Contract,OGURT01
+YCREAM02-X,Light Cream 250ml,Logistics,Supplier A,2025-07-14,56,233.97,13102.32,Contract,CREAM02
+CHEDDAR01_B,Cheddar Cheese 200g,Logistics,Supplier E,2024-10-22,71,245.26,17413.46,One-off,CHEDDAR01
+YOGURT02,Flavored Yogurt 150g,Procurement,Supplier E,2025-03-02,28,78.13,2187.64,One-off,OGURT02
+CHEDDAR02-Y,Cheddar Cheese 500g,Quality Control,Supplier E,2025-01-17,60,150.25,9015.0,One-off,CHEDDAR02
+ZYOGURT01,Plain Yogurt 150g,Production,Supplier C,2024-10-08,81,151.68,12286.08,Contract,YOGURT01
+CHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier D,2024-10-29,49,176.71,8658.79,One-off,CHEDDAR02
+YYOGURT02_A,Flavored Yogurt 150g,Sales,Supplier E,2025-08-11,15,183.61,2754.15,Contract,YOGURT02
+BUTTER02-X,Unsalted Butter 100g,Production,Supplier A,2024-12-24,29,50.61,1467.69,One-off,BUTTER02
+YOGURT01_A,Plain Yogurt 150g,Logistics,Supplier A,2025-04-08,35,123.82,4333.7,Contract,OGURT01
+CHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier C,2025-01-25,12,149.27,1791.24,One-off,CHEDDAR01
+XYOGURT01-Y,Plain Yogurt 150g,Procurement,Supplier B,2024-10-04,9,90.51,814.59,Contract,YOGURT01
+ZBUTTER02,Unsalted Butter 100g,Production,Supplier D,2025-04-18,88,112.37,9888.56,One-off,BUTTER02
+ZBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier E,2024-09-21,32,127.57,4082.24,One-off,BUTTER01
+YMILK002,Whole Milk 500ml,Production,Supplier A,2025-03-29,86,61.67,5303.62,Contract,MILK002
+ZBUTTER01_B,Salted Butter 100g,Logistics,Supplier D,2025-02-26,19,72.37,1375.03,Contract,BUTTER01
+YYOGURT01_A,Plain Yogurt 150g,Quality Control,Supplier B,2024-11-17,55,181.27,9969.85,Contract,YOGURT01
+XCREAM02-X,Light Cream 250ml,Quality Control,Supplier C,2025-02-17,23,235.43,5414.89,One-off,CREAM02
+BUTTER01,Salted Butter 100g,Production,Supplier D,2025-02-19,96,238.05,22852.8,One-off,BUTTER01
+ZBUTTER02-X,Unsalted Butter 100g,Logistics,Supplier A,2024-09-21,12,243.94,2927.28,Contract,BUTTER02
+ZYOGURT02,Flavored Yogurt 150g,Sales,Supplier B,2024-09-08,44,112.7,4958.8,One-off,YOGURT02
+XYOGURT01-X,Plain Yogurt 150g,Sales,Supplier B,2025-04-14,77,225.93,17396.61,Contract,YOGURT01
+XCHEDDAR02-Y,Cheddar Cheese 500g,Quality Control,Supplier B,2025-06-16,66,81.03,5347.98,One-off,CHEDDAR02
+ZYOGURT01,Plain Yogurt 150g,Production,Supplier C,2025-07-23,97,146.64,14224.08,Contract,YOGURT01
+ZCREAM02_A,Light Cream 250ml,Procurement,Supplier C,2025-02-05,2,213.83,427.66,One-off,CREAM02
+XYOGURT01_A,Plain Yogurt 150g,Procurement,Supplier A,2025-08-20,96,181.28,17402.88,Contract,YOGURT01
+YMILK001,Whole Milk 1L,Quality Control,Supplier A,2024-11-14,34,78.59,2672.06,One-off,MILK001
+ZBUTTER02_B,Unsalted Butter 100g,Quality Control,Supplier E,2025-06-25,18,140.35,2526.3,One-off,BUTTER02
+ZMILK001-X,Whole Milk 1L,Procurement,Supplier B,2025-03-13,75,160.73,12054.75,One-off,MILK001
+ZCHEDDAR02_A,Cheddar Cheese 500g,Sales,Supplier B,2024-09-20,28,200.8,5622.4,Contract,CHEDDAR02
+XBUTTER01_B,Salted Butter 100g,Sales,Supplier E,2025-07-08,9,141.18,1270.62,Contract,BUTTER01
+ZCHEDDAR02_B,Cheddar Cheese 500g,Quality Control,Supplier E,2025-05-27,84,55.48,4660.32,Contract,CHEDDAR02
+YBUTTER02,Unsalted Butter 100g,Logistics,Supplier E,2025-03-28,88,79.12,6962.56,One-off,BUTTER02
+XBUTTER01,Salted Butter 100g,Sales,Supplier C,2025-02-15,76,195.21,14835.96,One-off,BUTTER01
+YCHEDDAR01-Y,Cheddar Cheese 200g,Procurement,Supplier E,2025-02-16,58,100.81,5846.98,One-off,CHEDDAR01
+YMILK001-Y,Whole Milk 1L,Procurement,Supplier D,2024-12-31,22,182.04,4004.88,Contract,MILK001
+ZYOGURT02_B,Flavored Yogurt 150g,Logistics,Supplier B,2025-09-03,96,143.93,13817.28,Contract,YOGURT02
+YCREAM02_B,Light Cream 250ml,Production,Supplier A,2024-10-21,98,185.4,18169.2,Contract,CREAM02
+CHEDDAR02-X,Cheddar Cheese 500g,Procurement,Supplier B,2025-01-16,17,241.72,4109.24,One-off,CHEDDAR02
+ZBUTTER01,Salted Butter 100g,Production,Supplier B,2024-11-17,71,183.25,13010.75,Contract,BUTTER01
+YCREAM01_A,Heavy Cream 250ml,Quality Control,Supplier C,2025-03-18,92,203.74,18744.08,Contract,CREAM01
+CREAM02-X,Light Cream 250ml,Procurement,Supplier A,2025-07-02,2,248.89,497.78,Contract,CREAM02
+ZBUTTER02-Y,Unsalted Butter 100g,Procurement,Supplier C,2025-01-30,43,184.04,7913.72,Contract,BUTTER02
+YYOGURT01-Y,Plain Yogurt 150g,Quality Control,Supplier C,2025-01-09,76,78.79,5988.04,Contract,YOGURT01
+XMILK002-Y,Whole Milk 500ml,Procurement,Supplier E,2025-02-13,19,120.61,2291.59,One-off,MILK002
+ZCREAM02,Light Cream 250ml,Procurement,Supplier E,2025-04-13,8,209.41,1675.28,One-off,CREAM02
+XBUTTER01_A,Salted Butter 100g,Quality Control,Supplier E,2025-04-25,57,106.34,6061.38,One-off,BUTTER01
+XYOGURT02,Flavored Yogurt 150g,Sales,Supplier C,2024-11-03,8,138.48,1107.84,One-off,YOGURT02
+CREAM01,Heavy Cream 250ml,Procurement,Supplier B,2025-01-20,42,245.07,10292.94,Contract,CREAM01
+YMILK001_B,Whole Milk 1L,Quality Control,Supplier B,2025-04-09,76,77.62,5899.12,One-off,MILK001
+CREAM01-Y,Heavy Cream 250ml,Procurement,Supplier C,2025-08-02,80,85.21,6816.8,One-off,CREAM01
+XYOGURT01-Y,Plain Yogurt 150g,Quality Control,Supplier B,2025-08-14,98,205.69,20157.62,One-off,YOGURT01
+CHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier D,2024-11-28,44,241.27,10615.88,Contract,CHEDDAR01
+XCREAM01-Y,Heavy Cream 250ml,Production,Supplier A,2025-08-31,45,134.41,6048.45,Contract,CREAM01
+ZCHEDDAR02-X,Cheddar Cheese 500g,Logistics,Supplier A,2025-01-03,50,73.85,3692.5,Contract,CHEDDAR02
+YCHEDDAR02-X,Cheddar Cheese 500g,Quality Control,Supplier A,2024-11-12,59,106.75,6298.25,One-off,CHEDDAR02
+BUTTER02_B,Unsalted Butter 100g,Logistics,Supplier E,2024-12-08,30,70.96,2128.8,One-off,BUTTER02
+CREAM02-Y,Light Cream 250ml,Logistics,Supplier B,2024-10-22,28,162.14,4539.92,Contract,CREAM02
+ZBUTTER02-Y,Unsalted Butter 100g,Sales,Supplier B,2025-05-23,13,209.24,2720.12,Contract,BUTTER02
+MILK001-Y,Whole Milk 1L,Quality Control,Supplier C,2024-12-09,9,146.09,1314.81,One-off,MILK001
+YYOGURT02-X,Flavored Yogurt 150g,Logistics,Supplier B,2025-07-12,2,182.64,365.28,One-off,YOGURT02
+XBUTTER01_B,Salted Butter 100g,Quality Control,Supplier E,2024-10-30,20,212.94,4258.8,One-off,BUTTER01
+XMILK001-X,Whole Milk 1L,Logistics,Supplier D,2024-12-28,51,167.19,8526.69,One-off,MILK001
+YBUTTER01,Salted Butter 100g,Logistics,Supplier D,2025-06-25,65,154.27,10027.55,One-off,BUTTER01
+YMILK001_A,Whole Milk 1L,Logistics,Supplier C,2024-09-10,41,90.78,3721.98,One-off,MILK001
+ZCHEDDAR01,Cheddar Cheese 200g,Production,Supplier C,2025-07-04,5,226.36,1131.8,One-off,CHEDDAR01
+YYOGURT02,Flavored Yogurt 150g,Production,Supplier B,2024-10-13,41,222.91,9139.31,One-off,YOGURT02
+XMILK002-Y,Whole Milk 500ml,Sales,Supplier E,2024-12-16,35,213.54,7473.9,One-off,MILK002
+ZCHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier B,2025-07-06,32,170.19,5446.08,Contract,CHEDDAR02
+XBUTTER02-Y,Unsalted Butter 100g,Procurement,Supplier C,2025-06-26,34,69.76,2371.84,Contract,BUTTER02
+XCREAM02_A,Light Cream 250ml,Procurement,Supplier A,2025-03-23,26,146.1,3798.6,One-off,CREAM02
+ZCREAM01-X,Heavy Cream 250ml,Procurement,Supplier E,2025-07-20,3,247.73,743.19,Contract,CREAM01
+CREAM02_A,Light Cream 250ml,Logistics,Supplier C,2025-01-24,12,111.03,1332.36,One-off,CREAM02
+YOGURT01_B,Plain Yogurt 150g,Logistics,Supplier C,2025-03-22,44,236.26,10395.44,Contract,OGURT01
+XCHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier C,2024-10-12,74,89.17,6598.58,One-off,CHEDDAR01
+XCHEDDAR01-Y,Cheddar Cheese 200g,Sales,Supplier D,2024-12-28,35,191.67,6708.45,Contract,CHEDDAR01
+ZMILK001_B,Whole Milk 1L,Sales,Supplier C,2025-08-21,28,52.76,1477.28,One-off,MILK001
+XBUTTER02-X,Unsalted Butter 100g,Logistics,Supplier E,2025-08-21,54,166.81,9007.74,Contract,BUTTER02
+YYOGURT01,Plain Yogurt 150g,Procurement,Supplier E,2024-11-02,74,101.91,7541.34,Contract,YOGURT01
+BUTTER02_B,Unsalted Butter 100g,Procurement,Supplier B,2025-07-09,84,132.23,11107.32,One-off,BUTTER02
+XYOGURT02_A,Flavored Yogurt 150g,Sales,Supplier A,2024-09-08,60,112.16,6729.6,Contract,YOGURT02
+ZYOGURT02,Flavored Yogurt 150g,Quality Control,Supplier D,2025-06-12,35,192.24,6728.4,One-off,YOGURT02
+CHEDDAR02-X,Cheddar Cheese 500g,Quality Control,Supplier D,2025-05-29,61,207.58,12662.38,One-off,CHEDDAR02
+ZCREAM02_B,Light Cream 250ml,Procurement,Supplier C,2025-04-16,90,61.89,5570.1,One-off,CREAM02
+XCHEDDAR02-Y,Cheddar Cheese 500g,Logistics,Supplier D,2025-02-17,96,207.41,19911.36,Contract,CHEDDAR02
+XCHEDDAR02,Cheddar Cheese 500g,Production,Supplier C,2025-03-27,75,76.03,5702.25,One-off,CHEDDAR02
+YMILK001,Whole Milk 1L,Quality Control,Supplier B,2024-11-24,78,129.27,10083.06,Contract,MILK001
+YBUTTER01_B,Salted Butter 100g,Procurement,Supplier E,2025-03-27,39,201.51,7858.89,One-off,BUTTER01
+ZMILK001-Y,Whole Milk 1L,Production,Supplier A,2025-03-27,99,203.65,20161.35,Contract,MILK001
+CREAM02-Y,Light Cream 250ml,Procurement,Supplier A,2025-04-15,5,212.69,1063.45,One-off,CREAM02
+BUTTER02-X,Unsalted Butter 100g,Quality Control,Supplier E,2025-03-14,53,118.82,6297.46,Contract,BUTTER02
+CHEDDAR01_B,Cheddar Cheese 200g,Procurement,Supplier D,2025-07-22,72,166.39,11980.08,One-off,CHEDDAR01
+ZBUTTER02-Y,Unsalted Butter 100g,Production,Supplier D,2024-12-17,39,181.17,7065.63,Contract,BUTTER02
+BUTTER01-X,Salted Butter 100g,Quality Control,Supplier E,2024-10-18,48,167.97,8062.56,Contract,BUTTER01
+YCHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier E,2024-09-07,24,184.22,4421.28,One-off,CHEDDAR02
+YCHEDDAR02-Y,Cheddar Cheese 500g,Sales,Supplier E,2024-11-18,64,248.74,15919.36,Contract,CHEDDAR02
+YOGURT02_B,Flavored Yogurt 150g,Quality Control,Supplier B,2025-03-19,93,205.67,19127.31,One-off,OGURT02
+ZCREAM02_B,Light Cream 250ml,Production,Supplier A,2025-05-07,62,207.14,12842.68,One-off,CREAM02
+ZBUTTER02,Unsalted Butter 100g,Sales,Supplier D,2024-12-19,69,71.42,4927.98,Contract,BUTTER02
+CREAM02,Light Cream 250ml,Production,Supplier E,2025-01-30,24,54.43,1306.32,Contract,CREAM02
+CREAM02,Light Cream 250ml,Logistics,Supplier B,2024-09-10,17,216.4,3678.8,Contract,CREAM02
+YCHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier B,2025-04-15,55,103.31,5682.05,One-off,CHEDDAR01
+XCHEDDAR02,Cheddar Cheese 500g,Production,Supplier E,2025-08-22,49,237.29,11627.21,One-off,CHEDDAR02
+ZCREAM01_B,Heavy Cream 250ml,Production,Supplier A,2025-03-24,7,213.96,1497.72,One-off,CREAM01
+XCHEDDAR01_B,Cheddar Cheese 200g,Procurement,Supplier E,2024-10-23,90,110.2,9918.0,One-off,CHEDDAR01
+YCREAM01-X,Heavy Cream 250ml,Procurement,Supplier C,2024-11-27,35,172.26,6029.1,One-off,CREAM01
+YMILK002-X,Whole Milk 500ml,Quality Control,Supplier A,2025-08-22,6,58.42,350.52,One-off,MILK002
+XBUTTER01,Salted Butter 100g,Procurement,Supplier E,2025-03-31,80,177.66,14212.8,Contract,BUTTER01
+XMILK002,Whole Milk 500ml,Quality Control,Supplier E,2025-01-10,30,166.02,4980.6,One-off,MILK002
+ZMILK001-X,Whole Milk 1L,Quality Control,Supplier A,2025-01-28,75,176.62,13246.5,Contract,MILK001
+XCHEDDAR02-Y,Cheddar Cheese 500g,Sales,Supplier E,2025-05-25,4,205.51,822.04,Contract,CHEDDAR02
+CREAM01,Heavy Cream 250ml,Logistics,Supplier E,2025-06-16,60,160.2,9612.0,Contract,CREAM01
+XBUTTER02,Unsalted Butter 100g,Quality Control,Supplier E,2025-02-07,25,240.39,6009.75,Contract,BUTTER02
+YMILK002-X,Whole Milk 500ml,Production,Supplier E,2025-01-18,3,121.29,363.87,Contract,MILK002
+YCHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier D,2025-08-25,38,142.1,5399.8,One-off,CHEDDAR02
+YCREAM02-X,Light Cream 250ml,Logistics,Supplier B,2024-11-24,92,86.24,7934.08,Contract,CREAM02
+YMILK002-Y,Whole Milk 500ml,Production,Supplier D,2025-01-19,73,82.53,6024.69,Contract,MILK002
+YMILK001,Whole Milk 1L,Procurement,Supplier A,2025-06-16,33,247.9,8180.7,Contract,MILK001
+XYOGURT01_B,Plain Yogurt 150g,Production,Supplier C,2024-10-05,23,210.46,4840.58,Contract,YOGURT01
+XMILK002_A,Whole Milk 500ml,Quality Control,Supplier B,2024-12-30,54,90.04,4862.16,One-off,MILK002
+XBUTTER02_B,Unsalted Butter 100g,Sales,Supplier B,2025-04-18,71,101.07,7175.97,One-off,BUTTER02
+XBUTTER02_B,Unsalted Butter 100g,Logistics,Supplier D,2025-03-31,99,198.32,19633.68,One-off,BUTTER02
+ZCHEDDAR02-X,Cheddar Cheese 500g,Procurement,Supplier A,2025-05-15,89,139.59,12423.51,Contract,CHEDDAR02
+CREAM02-X,Light Cream 250ml,Quality Control,Supplier A,2024-09-11,83,195.46,16223.18,One-off,CREAM02
+YCREAM01-Y,Heavy Cream 250ml,Quality Control,Supplier E,2025-04-13,12,78.71,944.52,One-off,CREAM01
+CHEDDAR02_A,Cheddar Cheese 500g,Production,Supplier E,2025-05-12,26,164.55,4278.3,Contract,CHEDDAR02
+CHEDDAR02-Y,Cheddar Cheese 500g,Procurement,Supplier A,2025-07-08,53,243.23,12891.19,Contract,CHEDDAR02
+YCREAM02-Y,Light Cream 250ml,Sales,Supplier A,2024-09-11,50,205.12,10256.0,Contract,CREAM02
+ZMILK002-Y,Whole Milk 500ml,Sales,Supplier D,2025-01-06,17,145.46,2472.82,Contract,MILK002
+CHEDDAR02-Y,Cheddar Cheese 500g,Procurement,Supplier D,2025-05-31,68,104.22,7086.96,One-off,CHEDDAR02
+XCHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier E,2025-02-16,74,105.56,7811.44,Contract,CHEDDAR01
+XBUTTER02,Unsalted Butter 100g,Quality Control,Supplier A,2025-04-12,2,89.77,179.54,One-off,BUTTER02
+ZCREAM01_B,Heavy Cream 250ml,Quality Control,Supplier D,2025-02-02,42,116.83,4906.86,Contract,CREAM01
+YMILK002_A,Whole Milk 500ml,Quality Control,Supplier D,2024-12-01,19,116.16,2207.04,One-off,MILK002
+YYOGURT02-Y,Flavored Yogurt 150g,Quality Control,Supplier A,2025-02-12,27,202.61,5470.47,Contract,YOGURT02
+YBUTTER02_B,Unsalted Butter 100g,Quality Control,Supplier A,2025-06-07,12,81.28,975.36,Contract,BUTTER02
+XBUTTER01-Y,Salted Butter 100g,Sales,Supplier C,2024-12-03,22,201.22,4426.84,One-off,BUTTER01
+YCHEDDAR02-X,Cheddar Cheese 500g,Production,Supplier C,2024-11-04,84,200.15,16812.6,Contract,CHEDDAR02
+XMILK002-Y,Whole Milk 500ml,Procurement,Supplier C,2025-02-22,86,187.88,16157.68,Contract,MILK002
+ZCREAM01,Heavy Cream 250ml,Procurement,Supplier E,2025-02-23,50,205.12,10256.0,One-off,CREAM01
+ZMILK001-Y,Whole Milk 1L,Procurement,Supplier D,2025-04-28,12,235.11,2821.32,Contract,MILK001
+YMILK001-Y,Whole Milk 1L,Production,Supplier C,2025-04-19,14,165.32,2314.48,One-off,MILK001
+ZCHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier E,2025-08-07,13,180.27,2343.51,One-off,CHEDDAR02
+YCHEDDAR02_B,Cheddar Cheese 500g,Production,Supplier A,2025-04-29,85,143.27,12177.95,Contract,CHEDDAR02
+XBUTTER02,Unsalted Butter 100g,Logistics,Supplier B,2024-12-02,85,65.11,5534.35,One-off,BUTTER02
+XCREAM01,Heavy Cream 250ml,Procurement,Supplier C,2024-11-18,72,77.71,5595.12,One-off,CREAM01
+ZCHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier E,2025-01-18,2,207.19,414.38,One-off,CHEDDAR01
+XMILK002_A,Whole Milk 500ml,Quality Control,Supplier E,2024-09-25,85,179.09,15222.65,Contract,MILK002
+XMILK001-Y,Whole Milk 1L,Logistics,Supplier E,2025-02-02,52,186.73,9709.96,One-off,MILK001
+XYOGURT01_B,Plain Yogurt 150g,Production,Supplier A,2025-02-14,79,199.56,15765.24,One-off,YOGURT01
+CREAM02_B,Light Cream 250ml,Sales,Supplier E,2025-01-01,61,171.6,10467.6,Contract,CREAM02
+BUTTER01,Salted Butter 100g,Production,Supplier A,2024-12-11,74,118.66,8780.84,Contract,BUTTER01
+ZCREAM01,Heavy Cream 250ml,Production,Supplier E,2024-12-18,71,219.68,15597.28,One-off,CREAM01
+XCREAM01,Heavy Cream 250ml,Production,Supplier E,2025-03-12,49,201.41,9869.09,One-off,CREAM01
+ZYOGURT01-X,Plain Yogurt 150g,Sales,Supplier D,2024-09-18,31,148.1,4591.1,One-off,YOGURT01
+CREAM02-Y,Light Cream 250ml,Procurement,Supplier C,2025-05-28,93,235.73,21922.89,Contract,CREAM02
+YOGURT02_A,Flavored Yogurt 150g,Production,Supplier C,2024-11-01,87,129.87,11298.69,Contract,OGURT02
+ZYOGURT01_B,Plain Yogurt 150g,Logistics,Supplier A,2024-11-18,89,228.72,20356.08,One-off,YOGURT01
+ZBUTTER01_B,Salted Butter 100g,Logistics,Supplier A,2024-12-23,25,56.64,1416.0,One-off,BUTTER01
+ZMILK001,Whole Milk 1L,Logistics,Supplier E,2025-02-24,65,236.98,15403.7,One-off,MILK001
+CREAM02_B,Light Cream 250ml,Quality Control,Supplier B,2025-05-31,68,181.51,12342.68,Contract,CREAM02
+XCREAM02_A,Light Cream 250ml,Sales,Supplier A,2025-07-15,86,145.53,12515.58,One-off,CREAM02
+BUTTER01_B,Salted Butter 100g,Production,Supplier C,2025-02-09,16,103.26,1652.16,Contract,BUTTER01
+XYOGURT01_A,Plain Yogurt 150g,Production,Supplier B,2025-06-18,21,221.51,4651.71,Contract,YOGURT01
+XCREAM01-X,Heavy Cream 250ml,Quality Control,Supplier D,2025-02-01,21,219.65,4612.65,One-off,CREAM01
+MILK002,Whole Milk 500ml,Sales,Supplier E,2024-09-26,24,214.44,5146.56,One-off,MILK002
+CREAM02,Light Cream 250ml,Quality Control,Supplier C,2025-05-27,83,156.62,12999.46,Contract,CREAM02
+XMILK002,Whole Milk 500ml,Production,Supplier D,2024-10-13,45,158.42,7128.9,One-off,MILK002
+YOGURT01-X,Plain Yogurt 150g,Logistics,Supplier E,2025-06-14,2,220.2,440.4,Contract,OGURT01
+ZMILK002-X,Whole Milk 500ml,Sales,Supplier C,2025-05-24,43,209.64,9014.52,One-off,MILK002
+XCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier D,2024-11-08,89,205.87,18322.43,Contract,CHEDDAR02
+YCHEDDAR01_B,Cheddar Cheese 200g,Production,Supplier D,2025-01-02,40,56.15,2246.0,One-off,CHEDDAR01
+XMILK001_A,Whole Milk 1L,Logistics,Supplier A,2025-04-22,65,128.35,8342.75,Contract,MILK001
+YCHEDDAR02_B,Cheddar Cheese 500g,Production,Supplier D,2025-06-15,33,108.43,3578.19,Contract,CHEDDAR02
+ZCHEDDAR02-Y,Cheddar Cheese 500g,Quality Control,Supplier E,2024-09-08,3,150.74,452.22,One-off,CHEDDAR02
+MILK002_B,Whole Milk 500ml,Production,Supplier E,2025-08-20,19,243.26,4621.94,Contract,MILK002
+XYOGURT02-X,Flavored Yogurt 150g,Logistics,Supplier B,2025-04-06,87,178.14,15498.18,One-off,YOGURT02
+CHEDDAR02_A,Cheddar Cheese 500g,Sales,Supplier A,2025-05-31,43,115.32,4958.76,One-off,CHEDDAR02
+YOGURT01,Plain Yogurt 150g,Quality Control,Supplier D,2024-11-08,68,216.31,14709.08,Contract,OGURT01
+XMILK001,Whole Milk 1L,Quality Control,Supplier D,2024-10-11,73,104.11,7600.03,Contract,MILK001
+CREAM01_A,Heavy Cream 250ml,Procurement,Supplier D,2025-02-14,35,88.55,3099.25,One-off,CREAM01
+XBUTTER01,Salted Butter 100g,Procurement,Supplier B,2024-12-23,58,131.49,7626.42,One-off,BUTTER01
+YCHEDDAR02_B,Cheddar Cheese 500g,Production,Supplier A,2025-05-22,79,135.71,10721.09,One-off,CHEDDAR02
+XMILK002_A,Whole Milk 500ml,Sales,Supplier B,2025-05-31,46,77.16,3549.36,One-off,MILK002
+BUTTER01,Salted Butter 100g,Procurement,Supplier E,2024-09-07,5,118.66,593.3,Contract,BUTTER01
+ZCREAM02_B,Light Cream 250ml,Sales,Supplier C,2025-05-29,81,173.74,14072.94,One-off,CREAM02
+XBUTTER02-X,Unsalted Butter 100g,Logistics,Supplier A,2024-09-12,51,67.46,3440.46,One-off,BUTTER02
+XMILK001-X,Whole Milk 1L,Sales,Supplier A,2025-05-06,8,92.47,739.76,One-off,MILK001
+CHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier C,2025-01-02,58,123.63,7170.54,Contract,CHEDDAR02
+ZCREAM01-Y,Heavy Cream 250ml,Procurement,Supplier E,2024-10-07,10,153.05,1530.5,One-off,CREAM01
+XCHEDDAR01_A,Cheddar Cheese 200g,Procurement,Supplier B,2025-07-07,70,139.78,9784.6,Contract,CHEDDAR01
+ZYOGURT01,Plain Yogurt 150g,Production,Supplier D,2025-05-05,78,75.09,5857.02,Contract,YOGURT01
+ZCREAM02,Light Cream 250ml,Quality Control,Supplier E,2025-01-01,43,207.37,8916.91,One-off,CREAM02
+XBUTTER01,Salted Butter 100g,Production,Supplier A,2025-03-22,91,201.14,18303.74,Contract,BUTTER01
+BUTTER02-Y,Unsalted Butter 100g,Logistics,Supplier D,2024-10-14,44,166.07,7307.08,One-off,BUTTER02
+YYOGURT02,Flavored Yogurt 150g,Logistics,Supplier C,2025-06-17,50,77.39,3869.5,Contract,YOGURT02
+YCREAM01_A,Heavy Cream 250ml,Logistics,Supplier B,2024-12-30,96,67.39,6469.44,Contract,CREAM01
+ZBUTTER01,Salted Butter 100g,Sales,Supplier E,2025-01-14,69,246.22,16989.18,Contract,BUTTER01
+XBUTTER01_A,Salted Butter 100g,Sales,Supplier A,2024-12-27,59,98.26,5797.34,One-off,BUTTER01
+YBUTTER01,Salted Butter 100g,Quality Control,Supplier C,2025-01-15,4,133.08,532.32,Contract,BUTTER01
+CHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier A,2025-07-07,10,172.93,1729.3,One-off,CHEDDAR02
+XMILK002-X,Whole Milk 500ml,Quality Control,Supplier C,2024-12-07,12,216.86,2602.32,One-off,MILK002
+ZBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier C,2024-09-05,43,78.82,3389.26,One-off,BUTTER01
+XYOGURT01,Plain Yogurt 150g,Sales,Supplier C,2025-08-10,57,180.68,10298.76,Contract,YOGURT01
+YCHEDDAR01-Y,Cheddar Cheese 200g,Sales,Supplier A,2024-11-01,46,113.12,5203.52,One-off,CHEDDAR01
+XYOGURT02-Y,Flavored Yogurt 150g,Quality Control,Supplier A,2025-05-17,91,220.92,20103.72,One-off,YOGURT02
+ZCHEDDAR01_B,Cheddar Cheese 200g,Procurement,Supplier D,2024-12-15,34,52.1,1771.4,Contract,CHEDDAR01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Production,Supplier E,2025-06-10,57,207.8,11844.6,Contract,CHEDDAR01
+BUTTER01,Salted Butter 100g,Logistics,Supplier C,2025-03-02,39,232.36,9062.04,Contract,BUTTER01
+BUTTER02-X,Unsalted Butter 100g,Sales,Supplier D,2025-03-17,9,178.69,1608.21,Contract,BUTTER02
+YCREAM01,Heavy Cream 250ml,Quality Control,Supplier C,2025-07-26,93,228.94,21291.42,One-off,CREAM01
+YOGURT01-Y,Plain Yogurt 150g,Quality Control,Supplier C,2024-09-26,69,61.73,4259.37,One-off,OGURT01
+ZCREAM02,Light Cream 250ml,Production,Supplier D,2025-04-02,17,69.35,1178.95,Contract,CREAM02
+CREAM01,Heavy Cream 250ml,Logistics,Supplier A,2025-04-17,45,107.35,4830.75,One-off,CREAM01
+YOGURT02_A,Flavored Yogurt 150g,Quality Control,Supplier E,2024-10-19,31,83.35,2583.85,Contract,OGURT02
+ZCHEDDAR01_A,Cheddar Cheese 200g,Production,Supplier B,2025-05-11,12,147.88,1774.56,One-off,CHEDDAR01
+YYOGURT01,Plain Yogurt 150g,Production,Supplier A,2024-10-19,93,173.19,16106.67,Contract,YOGURT01
+CREAM02_A,Light Cream 250ml,Procurement,Supplier B,2025-08-05,88,164.82,14504.16,Contract,CREAM02
+CHEDDAR01-X,Cheddar Cheese 200g,Procurement,Supplier A,2025-05-03,15,93.67,1405.05,One-off,CHEDDAR01
+ZBUTTER02_B,Unsalted Butter 100g,Procurement,Supplier C,2024-11-10,7,198.59,1390.13,One-off,BUTTER02
+CHEDDAR02_A,Cheddar Cheese 500g,Procurement,Supplier C,2025-02-02,6,116.86,701.16,One-off,CHEDDAR02
+YCREAM02_B,Light Cream 250ml,Procurement,Supplier C,2025-04-12,35,65.11,2278.85,Contract,CREAM02
+XBUTTER01-Y,Salted Butter 100g,Production,Supplier E,2025-03-19,35,63.27,2214.45,One-off,BUTTER01
+ZYOGURT02-Y,Flavored Yogurt 150g,Logistics,Supplier C,2025-02-18,46,93.46,4299.16,One-off,YOGURT02
+ZYOGURT01,Plain Yogurt 150g,Logistics,Supplier B,2024-11-24,18,141.2,2541.6,One-off,YOGURT01
+ZCHEDDAR02-X,Cheddar Cheese 500g,Logistics,Supplier E,2025-02-26,18,122.22,2199.96,One-off,CHEDDAR02
+XMILK002-Y,Whole Milk 500ml,Quality Control,Supplier B,2024-12-13,96,126.54,12147.84,One-off,MILK002
+ZCREAM01-X,Heavy Cream 250ml,Procurement,Supplier C,2025-02-25,31,243.03,7533.93,One-off,CREAM01
+XCREAM01_A,Heavy Cream 250ml,Production,Supplier C,2025-02-24,13,64.76,841.88,One-off,CREAM01
+XCREAM02,Light Cream 250ml,Quality Control,Supplier A,2025-03-15,31,142.72,4424.32,One-off,CREAM02
+CHEDDAR01-X,Cheddar Cheese 200g,Production,Supplier D,2025-06-23,92,203.41,18713.72,One-off,CHEDDAR01
+YCHEDDAR01-Y,Cheddar Cheese 200g,Procurement,Supplier E,2025-01-13,49,216.34,10600.66,Contract,CHEDDAR01
+YBUTTER01_B,Salted Butter 100g,Quality Control,Supplier D,2025-08-11,28,65.34,1829.52,Contract,BUTTER01
+XCREAM02_A,Light Cream 250ml,Production,Supplier C,2025-07-12,6,214.22,1285.32,Contract,CREAM02
+ZYOGURT01_B,Plain Yogurt 150g,Procurement,Supplier B,2025-06-25,79,138.81,10965.99,Contract,YOGURT01
+YBUTTER01_B,Salted Butter 100g,Production,Supplier E,2024-09-06,99,175.61,17385.39,One-off,BUTTER01
+YOGURT01-Y,Plain Yogurt 150g,Procurement,Supplier E,2025-07-19,59,67.01,3953.59,One-off,OGURT01
+YMILK002-X,Whole Milk 500ml,Sales,Supplier C,2024-11-01,22,212.15,4667.3,Contract,MILK002
+YMILK002,Whole Milk 500ml,Logistics,Supplier B,2025-04-24,49,208.69,10225.81,Contract,MILK002
+XBUTTER01-Y,Salted Butter 100g,Sales,Supplier D,2025-01-26,84,214.96,18056.64,One-off,BUTTER01
+ZCREAM01-Y,Heavy Cream 250ml,Procurement,Supplier A,2025-01-31,75,61.53,4614.75,One-off,CREAM01
+XCREAM02-Y,Light Cream 250ml,Sales,Supplier A,2024-12-17,7,240.53,1683.71,Contract,CREAM02
+YOGURT01_A,Plain Yogurt 150g,Procurement,Supplier E,2025-05-15,97,121.54,11789.38,One-off,OGURT01
+BUTTER02-Y,Unsalted Butter 100g,Logistics,Supplier D,2025-01-18,94,166.19,15621.86,One-off,BUTTER02
+XMILK001,Whole Milk 1L,Production,Supplier C,2025-01-09,76,159.05,12087.8,One-off,MILK001
+YCHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier C,2024-11-19,29,219.75,6372.75,Contract,CHEDDAR01
+MILK002_A,Whole Milk 500ml,Logistics,Supplier C,2024-09-14,58,164.18,9522.44,One-off,MILK002
+XMILK001,Whole Milk 1L,Production,Supplier E,2024-11-24,56,154.07,8627.92,One-off,MILK001
+ZBUTTER01_B,Salted Butter 100g,Quality Control,Supplier C,2025-03-09,4,100.43,401.72,Contract,BUTTER01
+XBUTTER01_A,Salted Butter 100g,Logistics,Supplier C,2025-04-24,8,199.41,1595.28,Contract,BUTTER01
+CHEDDAR01_A,Cheddar Cheese 200g,Quality Control,Supplier B,2025-03-21,38,243.96,9270.48,Contract,CHEDDAR01
+XYOGURT02_A,Flavored Yogurt 150g,Sales,Supplier C,2025-06-14,78,104.32,8136.96,Contract,YOGURT02
+MILK001,Whole Milk 1L,Sales,Supplier E,2025-05-14,4,218.16,872.64,One-off,MILK001
+YCHEDDAR01-X,Cheddar Cheese 200g,Sales,Supplier D,2025-03-11,6,51.04,306.24,Contract,CHEDDAR01
+BUTTER01,Salted Butter 100g,Procurement,Supplier B,2024-12-03,31,249.37,7730.47,One-off,BUTTER01
+YMILK001_B,Whole Milk 1L,Production,Supplier B,2024-09-07,15,200.68,3010.2,Contract,MILK001
+ZCREAM02,Light Cream 250ml,Sales,Supplier D,2025-05-06,57,64.61,3682.77,Contract,CREAM02
+XCREAM01-X,Heavy Cream 250ml,Sales,Supplier B,2025-04-17,34,185.5,6307.0,One-off,CREAM01
+YCREAM01-Y,Heavy Cream 250ml,Quality Control,Supplier E,2025-01-07,65,80.79,5251.35,One-off,CREAM01
+ZBUTTER02_A,Unsalted Butter 100g,Production,Supplier E,2025-01-22,76,195.46,14854.96,One-off,BUTTER02
+YMILK002-Y,Whole Milk 500ml,Sales,Supplier D,2025-05-27,59,168.16,9921.44,One-off,MILK002
+BUTTER01,Salted Butter 100g,Production,Supplier E,2025-08-11,21,136.24,2861.04,One-off,BUTTER01
+YCHEDDAR01_A,Cheddar Cheese 200g,Procurement,Supplier D,2025-02-22,84,140.32,11786.88,Contract,CHEDDAR01
+CREAM02_B,Light Cream 250ml,Procurement,Supplier A,2025-03-28,37,60.76,2248.12,One-off,CREAM02
+YYOGURT02_A,Flavored Yogurt 150g,Production,Supplier E,2025-08-21,84,83.14,6983.76,One-off,YOGURT02
+ZCHEDDAR02-X,Cheddar Cheese 500g,Sales,Supplier D,2024-12-30,45,55.29,2488.05,One-off,CHEDDAR02
+YOGURT02_A,Flavored Yogurt 150g,Sales,Supplier C,2024-10-24,75,160.61,12045.75,Contract,OGURT02
+ZCHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier B,2024-09-06,39,144.67,5642.13,Contract,CHEDDAR02
+CHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier D,2025-03-17,84,101.12,8494.08,Contract,CHEDDAR02
+MILK001-X,Whole Milk 1L,Production,Supplier A,2025-07-10,71,64.79,4600.09,Contract,MILK001
+ZMILK001,Whole Milk 1L,Procurement,Supplier E,2025-05-31,5,87.34,436.7,Contract,MILK001
+MILK001_B,Whole Milk 1L,Quality Control,Supplier E,2025-03-20,24,224.4,5385.6,Contract,MILK001
+ZBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier D,2025-04-03,29,121.86,3533.94,Contract,BUTTER01
+MILK001_B,Whole Milk 1L,Procurement,Supplier D,2025-06-14,79,216.06,17068.74,Contract,MILK001
+ZYOGURT02,Flavored Yogurt 150g,Logistics,Supplier B,2025-04-23,83,179.45,14894.35,Contract,YOGURT02
+ZCREAM02-Y,Light Cream 250ml,Quality Control,Supplier A,2025-08-26,21,142.12,2984.52,One-off,CREAM02
+ZBUTTER02_B,Unsalted Butter 100g,Logistics,Supplier E,2024-09-03,52,159.09,8272.68,One-off,BUTTER02
+XCREAM01,Heavy Cream 250ml,Logistics,Supplier C,2025-05-11,3,113.89,341.67,Contract,CREAM01
+YOGURT02,Flavored Yogurt 150g,Production,Supplier B,2025-07-15,22,155.99,3431.78,Contract,OGURT02
+ZYOGURT01,Plain Yogurt 150g,Procurement,Supplier E,2025-03-09,93,121.76,11323.68,One-off,YOGURT01
+ZYOGURT01_A,Plain Yogurt 150g,Quality Control,Supplier D,2025-01-21,38,177.36,6739.68,One-off,YOGURT01
+YCHEDDAR02,Cheddar Cheese 500g,Production,Supplier A,2025-01-19,15,244.92,3673.8,One-off,CHEDDAR02
+XCREAM02,Light Cream 250ml,Sales,Supplier D,2025-05-16,20,129.33,2586.6,Contract,CREAM02
+XCREAM01_B,Heavy Cream 250ml,Production,Supplier D,2025-04-24,44,193.81,8527.64,One-off,CREAM01
+ZCHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier A,2024-09-22,65,68.56,4456.4,One-off,CHEDDAR01
+XBUTTER02,Unsalted Butter 100g,Sales,Supplier E,2025-08-04,60,202.24,12134.4,Contract,BUTTER02
+XBUTTER01-Y,Salted Butter 100g,Production,Supplier E,2025-07-31,59,177.22,10455.98,Contract,BUTTER01
+ZCHEDDAR01-X,Cheddar Cheese 200g,Sales,Supplier A,2025-02-19,91,87.74,7984.34,One-off,CHEDDAR01
+YMILK001-Y,Whole Milk 1L,Production,Supplier E,2025-03-06,95,222.38,21126.1,Contract,MILK001
+ZCREAM02,Light Cream 250ml,Logistics,Supplier B,2024-10-03,84,73.49,6173.16,One-off,CREAM02
+CREAM02,Light Cream 250ml,Production,Supplier A,2025-04-03,24,247.71,5945.04,One-off,CREAM02
+YCREAM02_A,Light Cream 250ml,Logistics,Supplier A,2025-03-12,67,243.9,16341.3,One-off,CREAM02
+ZCREAM01_A,Heavy Cream 250ml,Quality Control,Supplier E,2025-06-25,40,147.64,5905.6,One-off,CREAM01
+YOGURT02-Y,Flavored Yogurt 150g,Production,Supplier C,2025-01-07,77,98.39,7576.03,One-off,OGURT02
+YYOGURT01,Plain Yogurt 150g,Procurement,Supplier D,2024-09-10,2,52.97,105.94,Contract,YOGURT01
+XMILK001_B,Whole Milk 1L,Procurement,Supplier E,2025-01-06,2,229.22,458.44,Contract,MILK001
+YOGURT01_A,Plain Yogurt 150g,Sales,Supplier E,2025-01-07,88,111.4,9803.2,Contract,OGURT01
+XMILK001_A,Whole Milk 1L,Sales,Supplier A,2025-03-11,44,217.05,9550.2,One-off,MILK001
+CREAM01,Heavy Cream 250ml,Quality Control,Supplier A,2024-10-31,100,140.05,14005.0,One-off,CREAM01
+YYOGURT01,Plain Yogurt 150g,Quality Control,Supplier D,2025-05-24,100,118.34,11834.0,One-off,YOGURT01
+XCREAM02-Y,Light Cream 250ml,Quality Control,Supplier C,2024-11-14,66,164.83,10878.78,Contract,CREAM02
+YMILK002,Whole Milk 500ml,Sales,Supplier C,2024-10-29,98,124.93,12243.14,Contract,MILK002
+XMILK002_B,Whole Milk 500ml,Sales,Supplier E,2025-06-15,18,123.87,2229.66,One-off,MILK002
+ZBUTTER02_B,Unsalted Butter 100g,Production,Supplier B,2025-05-30,34,234.04,7957.36,Contract,BUTTER02
+YOGURT02-Y,Flavored Yogurt 150g,Sales,Supplier D,2025-08-30,19,161.13,3061.47,One-off,OGURT02
+ZMILK001-X,Whole Milk 1L,Production,Supplier E,2025-05-18,7,112.05,784.35,One-off,MILK001
+CREAM02-X,Light Cream 250ml,Sales,Supplier E,2024-12-24,27,53.47,1443.69,One-off,CREAM02
+YBUTTER01,Salted Butter 100g,Procurement,Supplier B,2024-12-29,1,200.81,200.81,Contract,BUTTER01
+YCREAM02-X,Light Cream 250ml,Logistics,Supplier A,2025-05-16,61,202.03,12323.83,One-off,CREAM02
+MILK001,Whole Milk 1L,Procurement,Supplier B,2024-11-12,64,146.46,9373.44,Contract,MILK001
+ZYOGURT01_B,Plain Yogurt 150g,Logistics,Supplier B,2024-11-08,6,77.28,463.68,One-off,YOGURT01
+YCHEDDAR01-X,Cheddar Cheese 200g,Production,Supplier A,2024-10-24,10,150.72,1507.2,One-off,CHEDDAR01
+YYOGURT02-X,Flavored Yogurt 150g,Logistics,Supplier C,2025-05-18,78,122.29,9538.62,One-off,YOGURT02
+ZYOGURT01-Y,Plain Yogurt 150g,Sales,Supplier A,2025-08-30,57,236.44,13477.08,One-off,YOGURT01
+YMILK002,Whole Milk 500ml,Sales,Supplier C,2025-03-30,96,53.6,5145.6,One-off,MILK002
+XCREAM02-Y,Light Cream 250ml,Sales,Supplier D,2025-04-07,82,89.9,7371.8,Contract,CREAM02
+YMILK002,Whole Milk 500ml,Sales,Supplier C,2025-06-14,55,157.72,8674.6,One-off,MILK002
+XCREAM02-Y,Light Cream 250ml,Quality Control,Supplier B,2024-10-23,5,138.99,694.95,One-off,CREAM02
+YBUTTER02_A,Unsalted Butter 100g,Logistics,Supplier A,2025-05-04,12,54.49,653.88,Contract,BUTTER02
+YBUTTER01,Salted Butter 100g,Sales,Supplier D,2024-10-30,28,231.86,6492.08,Contract,BUTTER01
+XCHEDDAR02_B,Cheddar Cheese 500g,Quality Control,Supplier B,2025-05-05,30,88.74,2662.2,Contract,CHEDDAR02
+BUTTER02_B,Unsalted Butter 100g,Procurement,Supplier D,2024-12-24,89,237.54,21141.06,One-off,BUTTER02
+YBUTTER02_B,Unsalted Butter 100g,Sales,Supplier A,2025-01-21,4,108.34,433.36,One-off,BUTTER02
+XCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier E,2024-10-29,31,226.67,7026.77,Contract,CHEDDAR02
+YCREAM01,Heavy Cream 250ml,Quality Control,Supplier C,2025-03-07,59,236.02,13925.18,One-off,CREAM01
+XCHEDDAR01_A,Cheddar Cheese 200g,Sales,Supplier E,2025-03-06,63,172.38,10859.94,One-off,CHEDDAR01
+XCHEDDAR02_A,Cheddar Cheese 500g,Quality Control,Supplier C,2024-11-06,34,101.72,3458.48,Contract,CHEDDAR02
+BUTTER02_A,Unsalted Butter 100g,Production,Supplier D,2024-09-05,26,197.96,5146.96,One-off,BUTTER02
+CREAM01,Heavy Cream 250ml,Production,Supplier E,2024-11-05,25,181.88,4547.0,One-off,CREAM01
+YOGURT01-Y,Plain Yogurt 150g,Quality Control,Supplier B,2024-10-06,76,149.15,11335.4,One-off,OGURT01
+XYOGURT01_A,Plain Yogurt 150g,Quality Control,Supplier C,2025-01-13,88,238.64,21000.32,One-off,YOGURT01
+YCREAM01-X,Heavy Cream 250ml,Sales,Supplier C,2024-09-30,33,142.54,4703.82,Contract,CREAM01
+ZMILK002-X,Whole Milk 500ml,Production,Supplier C,2025-08-09,35,146.61,5131.35,One-off,MILK002
+YYOGURT02_B,Flavored Yogurt 150g,Procurement,Supplier E,2025-05-01,79,199.51,15761.29,One-off,YOGURT02
+CREAM01_B,Heavy Cream 250ml,Quality Control,Supplier C,2024-09-28,34,223.34,7593.56,One-off,CREAM01
+XYOGURT01,Plain Yogurt 150g,Logistics,Supplier B,2025-08-29,50,156.09,7804.5,One-off,YOGURT01
+ZCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier A,2024-10-03,83,222.68,18482.44,Contract,CHEDDAR01
+CREAM02,Light Cream 250ml,Production,Supplier B,2025-04-07,56,193.23,10820.88,Contract,CREAM02
+YBUTTER01-X,Salted Butter 100g,Logistics,Supplier B,2025-07-09,8,162.02,1296.16,One-off,BUTTER01
+ZBUTTER02-X,Unsalted Butter 100g,Procurement,Supplier B,2025-05-20,6,187.46,1124.76,Contract,BUTTER02
+MILK001-Y,Whole Milk 1L,Sales,Supplier A,2025-03-06,25,127.56,3189.0,Contract,MILK001
+XYOGURT01_A,Plain Yogurt 150g,Production,Supplier A,2025-02-26,17,229.57,3902.69,One-off,YOGURT01
+XMILK001-Y,Whole Milk 1L,Production,Supplier C,2024-09-07,8,90.36,722.88,One-off,MILK001
+YOGURT01_B,Plain Yogurt 150g,Logistics,Supplier E,2025-06-10,93,179.84,16725.12,One-off,OGURT01
+ZYOGURT02_A,Flavored Yogurt 150g,Procurement,Supplier D,2024-11-26,47,92.44,4344.68,One-off,YOGURT02
+ZBUTTER02_B,Unsalted Butter 100g,Sales,Supplier C,2025-01-25,12,229.93,2759.16,One-off,BUTTER02
+ZMILK002,Whole Milk 500ml,Production,Supplier A,2024-11-16,61,123.64,7542.04,One-off,MILK002
+XMILK001-X,Whole Milk 1L,Quality Control,Supplier D,2025-09-02,99,145.84,14438.16,Contract,MILK001
+XBUTTER01_B,Salted Butter 100g,Procurement,Supplier A,2024-09-19,71,205.2,14569.2,One-off,BUTTER01
+CREAM02-Y,Light Cream 250ml,Logistics,Supplier A,2025-01-12,67,135.31,9065.77,One-off,CREAM02
+XBUTTER02,Unsalted Butter 100g,Sales,Supplier A,2025-07-11,88,179.04,15755.52,One-off,BUTTER02
+YCHEDDAR01-X,Cheddar Cheese 200g,Sales,Supplier C,2024-12-24,98,155.82,15270.36,Contract,CHEDDAR01
+YBUTTER02,Unsalted Butter 100g,Quality Control,Supplier C,2025-05-18,41,187.25,7677.25,Contract,BUTTER02
+XCREAM02,Light Cream 250ml,Quality Control,Supplier E,2024-12-31,71,153.3,10884.3,One-off,CREAM02
+XCREAM02-Y,Light Cream 250ml,Quality Control,Supplier E,2025-07-21,54,149.51,8073.54,One-off,CREAM02
+ZMILK001-X,Whole Milk 1L,Procurement,Supplier E,2025-03-30,11,152.58,1678.38,Contract,MILK001
+XMILK002-Y,Whole Milk 500ml,Logistics,Supplier B,2024-11-07,7,52.17,365.19,One-off,MILK002
+YBUTTER01_B,Salted Butter 100g,Logistics,Supplier B,2025-02-17,99,128.62,12733.38,One-off,BUTTER01
+CHEDDAR01,Cheddar Cheese 200g,Quality Control,Supplier E,2025-04-12,85,84.1,7148.5,Contract,CHEDDAR01
+ZYOGURT02,Flavored Yogurt 150g,Production,Supplier D,2024-09-11,83,212.37,17626.71,One-off,YOGURT02
+YCHEDDAR01_B,Cheddar Cheese 200g,Sales,Supplier D,2025-03-24,56,185.02,10361.12,Contract,CHEDDAR01
+MILK001_A,Whole Milk 1L,Production,Supplier B,2024-09-06,21,137.53,2888.13,One-off,MILK001
+ZYOGURT02-Y,Flavored Yogurt 150g,Quality Control,Supplier B,2025-02-11,85,216.99,18444.15,Contract,YOGURT02
+YMILK001_B,Whole Milk 1L,Logistics,Supplier D,2025-03-14,72,168.9,12160.8,One-off,MILK001
+XYOGURT01_A,Plain Yogurt 150g,Production,Supplier D,2025-03-30,12,202.58,2430.96,One-off,YOGURT01
+YYOGURT02_A,Flavored Yogurt 150g,Procurement,Supplier A,2025-07-19,66,161.04,10628.64,One-off,YOGURT02
+XMILK001_A,Whole Milk 1L,Production,Supplier D,2024-10-31,41,163.8,6715.8,Contract,MILK001
+ZMILK002,Whole Milk 500ml,Production,Supplier C,2024-11-28,40,245.26,9810.4,Contract,MILK002
+ZBUTTER01_A,Salted Butter 100g,Procurement,Supplier A,2025-05-27,94,144.06,13541.64,Contract,BUTTER01
+XCHEDDAR01-X,Cheddar Cheese 200g,Production,Supplier E,2025-08-19,34,219.22,7453.48,One-off,CHEDDAR01
+XCREAM01-X,Heavy Cream 250ml,Logistics,Supplier B,2024-09-25,48,221.79,10645.92,Contract,CREAM01
+ZCHEDDAR01-Y,Cheddar Cheese 200g,Procurement,Supplier C,2025-08-30,50,68.97,3448.5,One-off,CHEDDAR01
+YMILK002,Whole Milk 500ml,Logistics,Supplier E,2025-03-18,36,185.2,6667.2,Contract,MILK002
+YOGURT02_A,Flavored Yogurt 150g,Logistics,Supplier D,2025-01-12,89,139.41,12407.49,Contract,OGURT02
+YCHEDDAR02_A,Cheddar Cheese 500g,Procurement,Supplier C,2025-04-20,18,59.29,1067.22,Contract,CHEDDAR02
+YCREAM02-X,Light Cream 250ml,Logistics,Supplier E,2025-01-12,69,115.46,7966.74,Contract,CREAM02
+MILK001_B,Whole Milk 1L,Production,Supplier A,2024-09-20,58,178.88,10375.04,One-off,MILK001
+YCREAM01_B,Heavy Cream 250ml,Quality Control,Supplier A,2024-11-08,79,215.98,17062.42,Contract,CREAM01
+XBUTTER01,Salted Butter 100g,Production,Supplier C,2025-05-03,52,189.43,9850.36,Contract,BUTTER01
+YCHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier C,2025-01-28,17,249.2,4236.4,Contract,CHEDDAR02
+YYOGURT01-Y,Plain Yogurt 150g,Logistics,Supplier C,2024-11-13,9,72.15,649.35,Contract,YOGURT01
+ZBUTTER02_B,Unsalted Butter 100g,Sales,Supplier A,2024-12-15,64,167.67,10730.88,One-off,BUTTER02
+XMILK002,Whole Milk 500ml,Sales,Supplier B,2024-12-15,86,248.5,21371.0,One-off,MILK002
+YYOGURT02_A,Flavored Yogurt 150g,Logistics,Supplier E,2025-07-17,12,235.28,2823.36,Contract,YOGURT02
+YYOGURT02_B,Flavored Yogurt 150g,Sales,Supplier E,2025-04-27,46,112.46,5173.16,One-off,YOGURT02
+XBUTTER02,Unsalted Butter 100g,Procurement,Supplier E,2024-11-20,59,150.87,8901.33,Contract,BUTTER02
+XCREAM02,Light Cream 250ml,Production,Supplier A,2025-01-16,47,88.47,4158.09,Contract,CREAM02
+XYOGURT02,Flavored Yogurt 150g,Production,Supplier C,2024-11-25,69,203.23,14022.87,One-off,YOGURT02
+YCREAM02-X,Light Cream 250ml,Production,Supplier A,2024-11-19,70,96.73,6771.1,One-off,CREAM02
+YCREAM02_B,Light Cream 250ml,Procurement,Supplier D,2025-07-04,63,226.32,14258.16,Contract,CREAM02
+YCREAM02_A,Light Cream 250ml,Logistics,Supplier B,2025-04-03,11,170.48,1875.28,One-off,CREAM02
+ZMILK002-X,Whole Milk 500ml,Production,Supplier D,2025-01-27,39,74.07,2888.73,Contract,MILK002
+CHEDDAR02,Cheddar Cheese 500g,Production,Supplier E,2025-02-11,83,142.61,11836.63,Contract,CHEDDAR02
+XBUTTER01_A,Salted Butter 100g,Production,Supplier D,2024-10-13,65,178.03,11571.95,Contract,BUTTER01
+ZBUTTER01_B,Salted Butter 100g,Logistics,Supplier A,2025-06-23,49,142.46,6980.54,One-off,BUTTER01
+ZCREAM01-Y,Heavy Cream 250ml,Logistics,Supplier C,2024-09-13,24,122.13,2931.12,Contract,CREAM01
+CHEDDAR02,Cheddar Cheese 500g,Sales,Supplier D,2025-02-22,86,174.79,15031.94,One-off,CHEDDAR02
+XCREAM02,Light Cream 250ml,Procurement,Supplier A,2025-06-06,88,235.15,20693.2,Contract,CREAM02
+YCHEDDAR01-X,Cheddar Cheese 200g,Production,Supplier B,2025-01-13,4,125.23,500.92,Contract,CHEDDAR01
+YYOGURT01-X,Plain Yogurt 150g,Procurement,Supplier C,2025-04-13,77,88.01,6776.77,One-off,YOGURT01
+BUTTER02-Y,Unsalted Butter 100g,Quality Control,Supplier C,2025-05-17,85,100.18,8515.3,Contract,BUTTER02
+CHEDDAR01-X,Cheddar Cheese 200g,Procurement,Supplier B,2024-09-21,79,158.02,12483.58,One-off,CHEDDAR01
+CHEDDAR02,Cheddar Cheese 500g,Production,Supplier A,2025-07-24,4,71.63,286.52,Contract,CHEDDAR02
+YBUTTER01-Y,Salted Butter 100g,Sales,Supplier A,2025-06-20,19,243.43,4625.17,One-off,BUTTER01
+MILK001,Whole Milk 1L,Production,Supplier B,2024-12-09,49,63.42,3107.58,Contract,MILK001
+CREAM01,Heavy Cream 250ml,Procurement,Supplier C,2024-11-16,4,168.64,674.56,One-off,CREAM01
+YCREAM02,Light Cream 250ml,Quality Control,Supplier D,2024-09-08,93,162.17,15081.81,One-off,CREAM02
+ZCHEDDAR02-Y,Cheddar Cheese 500g,Logistics,Supplier C,2025-03-28,7,175.53,1228.71,Contract,CHEDDAR02
+YCHEDDAR02-Y,Cheddar Cheese 500g,Production,Supplier B,2024-12-19,55,153.56,8445.8,Contract,CHEDDAR02
+BUTTER02,Unsalted Butter 100g,Procurement,Supplier D,2025-02-13,90,91.86,8267.4,Contract,BUTTER02
+CHEDDAR02-X,Cheddar Cheese 500g,Production,Supplier A,2024-09-20,4,71.62,286.48,One-off,CHEDDAR02
+BUTTER01,Salted Butter 100g,Sales,Supplier C,2025-05-12,55,207.97,11438.35,Contract,BUTTER01
+ZBUTTER02,Unsalted Butter 100g,Production,Supplier A,2024-10-11,82,182.0,14924.0,Contract,BUTTER02
+MILK001,Whole Milk 1L,Sales,Supplier E,2025-07-25,76,247.95,18844.2,Contract,MILK001
+ZCREAM02-Y,Light Cream 250ml,Procurement,Supplier C,2024-12-14,65,65.19,4237.35,Contract,CREAM02
+XCHEDDAR02-X,Cheddar Cheese 500g,Procurement,Supplier D,2025-08-06,37,211.67,7831.79,Contract,CHEDDAR02
+YCHEDDAR02-Y,Cheddar Cheese 500g,Production,Supplier D,2025-07-08,66,100.0,6600.0,Contract,CHEDDAR02
+YBUTTER02,Unsalted Butter 100g,Quality Control,Supplier B,2025-05-16,29,146.54,4249.66,Contract,BUTTER02
+MILK002,Whole Milk 500ml,Production,Supplier C,2024-11-23,66,166.76,11006.16,One-off,MILK002
+YCHEDDAR01_B,Cheddar Cheese 200g,Sales,Supplier D,2024-09-20,78,58.95,4598.1,One-off,CHEDDAR01
+XYOGURT02,Flavored Yogurt 150g,Quality Control,Supplier A,2025-04-09,10,185.01,1850.1,Contract,YOGURT02
+YCHEDDAR02,Cheddar Cheese 500g,Procurement,Supplier E,2024-12-09,18,223.28,4019.04,Contract,CHEDDAR02
+ZBUTTER01,Salted Butter 100g,Procurement,Supplier C,2025-07-25,90,121.04,10893.6,Contract,BUTTER01
+XBUTTER02-X,Unsalted Butter 100g,Production,Supplier E,2024-09-03,64,205.95,13180.8,Contract,BUTTER02
+XCREAM01-Y,Heavy Cream 250ml,Quality Control,Supplier A,2025-04-16,37,197.06,7291.22,Contract,CREAM01
+ZCREAM01-Y,Heavy Cream 250ml,Logistics,Supplier C,2024-11-26,70,99.15,6940.5,Contract,CREAM01
+YBUTTER02,Unsalted Butter 100g,Production,Supplier C,2024-09-14,85,224.56,19087.6,One-off,BUTTER02
+XCHEDDAR02_A,Cheddar Cheese 500g,Logistics,Supplier B,2025-06-29,60,183.39,11003.4,Contract,CHEDDAR02
+ZCHEDDAR02-X,Cheddar Cheese 500g,Logistics,Supplier E,2025-02-15,9,122.65,1103.85,One-off,CHEDDAR02
+YCREAM01,Heavy Cream 250ml,Sales,Supplier A,2024-10-21,86,59.92,5153.12,Contract,CREAM01
+XBUTTER01_B,Salted Butter 100g,Procurement,Supplier C,2024-09-22,24,161.45,3874.8,One-off,BUTTER01
+CREAM01-Y,Heavy Cream 250ml,Sales,Supplier E,2024-10-30,24,56.96,1367.04,One-off,CREAM01
+ZYOGURT01-X,Plain Yogurt 150g,Production,Supplier C,2025-01-11,11,168.74,1856.14,Contract,YOGURT01
+YCREAM02_B,Light Cream 250ml,Sales,Supplier A,2025-01-25,72,97.85,7045.2,One-off,CREAM02
+XCHEDDAR01-X,Cheddar Cheese 200g,Procurement,Supplier E,2025-01-05,6,121.17,727.02,One-off,CHEDDAR01
+YCHEDDAR02,Cheddar Cheese 500g,Quality Control,Supplier D,2025-07-17,97,154.87,15022.39,One-off,CHEDDAR02
+BUTTER02,Unsalted Butter 100g,Quality Control,Supplier D,2025-04-21,26,54.22,1409.72,One-off,BUTTER02
+ZYOGURT02,Flavored Yogurt 150g,Production,Supplier E,2025-07-29,68,219.89,14952.52,Contract,YOGURT02
+ZMILK002,Whole Milk 500ml,Logistics,Supplier B,2025-04-13,6,123.76,742.56,One-off,MILK002
+XMILK002,Whole Milk 500ml,Quality Control,Supplier B,2025-04-23,66,133.46,8808.36,One-off,MILK002
+MILK001,Whole Milk 1L,Logistics,Supplier B,2025-05-11,64,202.92,12986.88,Contract,MILK001
+YBUTTER01,Salted Butter 100g,Logistics,Supplier B,2024-12-31,12,197.42,2369.04,Contract,BUTTER01
+YOGURT01_B,Plain Yogurt 150g,Procurement,Supplier B,2025-02-26,18,184.05,3312.9,One-off,OGURT01
+ZMILK002_B,Whole Milk 500ml,Quality Control,Supplier C,2025-07-20,48,86.08,4131.84,One-off,MILK002
+YBUTTER02_A,Unsalted Butter 100g,Logistics,Supplier C,2025-08-05,84,175.98,14782.32,Contract,BUTTER02
+CHEDDAR02-Y,Cheddar Cheese 500g,Procurement,Supplier D,2025-06-30,49,50.9,2494.1,Contract,CHEDDAR02
+CHEDDAR02-X,Cheddar Cheese 500g,Production,Supplier D,2025-09-01,69,68.97,4758.93,Contract,CHEDDAR02
+XMILK001-Y,Whole Milk 1L,Quality Control,Supplier C,2024-12-02,61,211.37,12893.57,Contract,MILK001
+XCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier C,2024-12-23,30,247.79,7433.7,Contract,CHEDDAR01
+ZYOGURT02,Flavored Yogurt 150g,Sales,Supplier B,2025-05-03,69,50.46,3481.74,Contract,YOGURT02
+ZMILK001_A,Whole Milk 1L,Sales,Supplier C,2025-03-08,31,55.79,1729.49,One-off,MILK001
+YYOGURT01_B,Plain Yogurt 150g,Logistics,Supplier A,2025-06-16,65,132.78,8630.7,One-off,YOGURT01
+BUTTER02,Unsalted Butter 100g,Procurement,Supplier A,2025-01-10,46,67.71,3114.66,One-off,BUTTER02
+XCREAM02,Light Cream 250ml,Procurement,Supplier E,2025-07-10,47,232.88,10945.36,Contract,CREAM02
+YMILK002-X,Whole Milk 500ml,Quality Control,Supplier B,2024-12-15,54,231.52,12502.08,One-off,MILK002
+XYOGURT01_B,Plain Yogurt 150g,Procurement,Supplier C,2025-06-01,60,234.79,14087.4,Contract,YOGURT01
+YMILK002,Whole Milk 500ml,Production,Supplier E,2025-01-15,27,129.76,3503.52,Contract,MILK002
+XBUTTER02,Unsalted Butter 100g,Sales,Supplier D,2024-09-06,13,214.92,2793.96,One-off,BUTTER02
+XMILK001,Whole Milk 1L,Logistics,Supplier B,2025-02-05,36,87.17,3138.12,One-off,MILK001
+ZBUTTER02_B,Unsalted Butter 100g,Quality Control,Supplier C,2024-11-06,91,121.37,11044.67,Contract,BUTTER02
+YYOGURT02-Y,Flavored Yogurt 150g,Sales,Supplier D,2025-08-27,8,173.29,1386.32,Contract,YOGURT02
+CHEDDAR01_A,Cheddar Cheese 200g,Sales,Supplier C,2025-02-01,32,126.02,4032.64,One-off,CHEDDAR01
+XMILK001-X,Whole Milk 1L,Procurement,Supplier B,2025-05-12,33,183.79,6065.07,One-off,MILK001
+XYOGURT02-X,Flavored Yogurt 150g,Sales,Supplier C,2025-04-10,40,57.02,2280.8,One-off,YOGURT02
+ZMILK001-X,Whole Milk 1L,Quality Control,Supplier D,2025-08-01,2,71.0,142.0,Contract,MILK001
+BUTTER01,Salted Butter 100g,Logistics,Supplier B,2025-02-06,62,155.6,9647.2,One-off,BUTTER01
+XCREAM01-Y,Heavy Cream 250ml,Production,Supplier E,2025-03-03,98,104.94,10284.12,Contract,CREAM01
+YCREAM02,Light Cream 250ml,Procurement,Supplier C,2024-10-25,60,111.83,6709.8,Contract,CREAM02
+MILK002_A,Whole Milk 500ml,Quality Control,Supplier C,2025-03-30,80,177.99,14239.2,Contract,MILK002
+ZMILK002_B,Whole Milk 500ml,Quality Control,Supplier C,2025-07-18,33,193.96,6400.68,One-off,MILK002
+XCREAM02_B,Light Cream 250ml,Quality Control,Supplier E,2024-09-24,7,59.39,415.73,One-off,CREAM02
+ZBUTTER01_B,Salted Butter 100g,Procurement,Supplier B,2025-01-27,92,160.83,14796.36,One-off,BUTTER01
+MILK001_B,Whole Milk 1L,Quality Control,Supplier A,2025-08-30,66,209.4,13820.4,Contract,MILK001
+XCHEDDAR02-X,Cheddar Cheese 500g,Logistics,Supplier E,2025-05-07,30,110.8,3324.0,Contract,CHEDDAR02
+YBUTTER01_B,Salted Butter 100g,Quality Control,Supplier D,2024-11-03,66,227.32,15003.12,Contract,BUTTER01
+XCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier C,2024-11-17,53,74.14,3929.42,One-off,CHEDDAR01
+BUTTER01,Salted Butter 100g,Production,Supplier A,2024-09-29,34,112.99,3841.66,Contract,BUTTER01
+ZCREAM02-X,Light Cream 250ml,Procurement,Supplier D,2025-05-17,72,172.98,12454.56,Contract,CREAM02
+CHEDDAR02-X,Cheddar Cheese 500g,Production,Supplier B,2025-03-18,90,218.09,19628.1,One-off,CHEDDAR02
+YYOGURT01-Y,Plain Yogurt 150g,Sales,Supplier C,2025-02-27,16,138.86,2221.76,One-off,YOGURT01
+XYOGURT01,Plain Yogurt 150g,Sales,Supplier E,2025-07-07,82,199.82,16385.24,Contract,YOGURT01
+YCHEDDAR01,Cheddar Cheese 200g,Production,Supplier B,2025-03-05,90,101.42,9127.8,Contract,CHEDDAR01
+XYOGURT02,Flavored Yogurt 150g,Logistics,Supplier A,2025-07-28,47,111.2,5226.4,One-off,YOGURT02
+YCHEDDAR02_A,Cheddar Cheese 500g,Sales,Supplier D,2025-04-03,45,122.26,5501.7,Contract,CHEDDAR02
+YCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier B,2025-06-24,55,238.85,13136.75,Contract,CHEDDAR01
+YYOGURT01,Plain Yogurt 150g,Production,Supplier E,2025-08-21,11,118.54,1303.94,One-off,YOGURT01
+ZCREAM02,Light Cream 250ml,Logistics,Supplier D,2025-03-09,89,194.87,17343.43,One-off,CREAM02
+XCHEDDAR01,Cheddar Cheese 200g,Procurement,Supplier E,2025-08-17,1,89.84,89.84,One-off,CHEDDAR01
+YCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier A,2025-05-03,53,192.44,10199.32,One-off,CHEDDAR02
+MILK002_B,Whole Milk 500ml,Production,Supplier D,2024-10-27,63,170.31,10729.53,One-off,MILK002
+ZMILK002_A,Whole Milk 500ml,Sales,Supplier C,2025-07-09,92,72.35,6656.2,One-off,MILK002
+XCHEDDAR02_A,Cheddar Cheese 500g,Procurement,Supplier B,2025-04-16,85,223.98,19038.3,Contract,CHEDDAR02
+CHEDDAR01,Cheddar Cheese 200g,Production,Supplier A,2025-08-30,36,234.32,8435.52,Contract,CHEDDAR01
+XCHEDDAR01_A,Cheddar Cheese 200g,Logistics,Supplier C,2024-11-06,19,217.09,4124.71,Contract,CHEDDAR01
+YCREAM02,Light Cream 250ml,Logistics,Supplier B,2024-12-19,50,126.51,6325.5,One-off,CREAM02
+XCREAM02-Y,Light Cream 250ml,Logistics,Supplier B,2025-01-04,85,122.61,10421.85,Contract,CREAM02
+ZMILK002_B,Whole Milk 500ml,Quality Control,Supplier A,2025-05-17,50,172.28,8614.0,One-off,MILK002
+XYOGURT01-X,Plain Yogurt 150g,Logistics,Supplier C,2024-09-24,28,102.66,2874.48,Contract,YOGURT01
+XCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier C,2025-03-13,50,187.01,9350.5,Contract,CHEDDAR01
+XMILK001_B,Whole Milk 1L,Quality Control,Supplier B,2025-01-10,58,194.22,11264.76,Contract,MILK001
+XBUTTER01_B,Salted Butter 100g,Quality Control,Supplier B,2024-12-09,17,98.6,1676.2,One-off,BUTTER01
+YCHEDDAR01-X,Cheddar Cheese 200g,Procurement,Supplier A,2024-11-26,38,130.13,4944.94,One-off,CHEDDAR01
+XMILK002-X,Whole Milk 500ml,Sales,Supplier D,2025-05-19,31,144.87,4490.97,One-off,MILK002
+YBUTTER01,Salted Butter 100g,Procurement,Supplier C,2024-09-26,18,243.18,4377.24,Contract,BUTTER01
+ZBUTTER01_A,Salted Butter 100g,Sales,Supplier B,2025-01-29,64,244.29,15634.56,Contract,BUTTER01
+YCREAM01-Y,Heavy Cream 250ml,Procurement,Supplier D,2025-04-01,79,136.04,10747.16,Contract,CREAM01
+YCREAM02,Light Cream 250ml,Logistics,Supplier C,2025-06-10,58,55.1,3195.8,One-off,CREAM02
+YCREAM02_A,Light Cream 250ml,Logistics,Supplier E,2025-01-07,80,119.74,9579.2,Contract,CREAM02
+XYOGURT02-X,Flavored Yogurt 150g,Logistics,Supplier E,2025-07-03,87,134.09,11665.83,One-off,YOGURT02
+XBUTTER02_A,Unsalted Butter 100g,Quality Control,Supplier A,2025-05-13,12,119.17,1430.04,Contract,BUTTER02
+XMILK001,Whole Milk 1L,Quality Control,Supplier B,2025-01-14,65,66.7,4335.5,Contract,MILK001
+CREAM01,Heavy Cream 250ml,Logistics,Supplier A,2025-06-06,39,66.42,2590.38,Contract,CREAM01
+ZCHEDDAR02_B,Cheddar Cheese 500g,Procurement,Supplier E,2025-01-20,3,105.68,317.04,Contract,CHEDDAR02
+ZCREAM02-X,Light Cream 250ml,Sales,Supplier E,2025-04-14,75,50.93,3819.75,Contract,CREAM02
+ZYOGURT02-Y,Flavored Yogurt 150g,Quality Control,Supplier D,2025-03-26,4,58.19,232.76,Contract,YOGURT02
+ZCREAM01-Y,Heavy Cream 250ml,Logistics,Supplier C,2025-06-02,45,50.38,2267.1,One-off,CREAM01
+ZBUTTER02,Unsalted Butter 100g,Logistics,Supplier A,2025-03-12,21,95.85,2012.85,One-off,BUTTER02
+YBUTTER02_B,Unsalted Butter 100g,Logistics,Supplier D,2025-05-11,25,151.59,3789.75,One-off,BUTTER02
+ZMILK002-Y,Whole Milk 500ml,Logistics,Supplier E,2025-09-03,57,191.34,10906.38,Contract,MILK002
+YCHEDDAR01,Cheddar Cheese 200g,Sales,Supplier C,2025-07-11,69,73.47,5069.43,Contract,CHEDDAR01
+XCHEDDAR01-X,Cheddar Cheese 200g,Logistics,Supplier C,2024-12-01,62,104.96,6507.52,One-off,CHEDDAR01
+BUTTER02-X,Unsalted Butter 100g,Sales,Supplier D,2025-04-12,16,107.6,1721.6,One-off,BUTTER02
+ZCHEDDAR02,Cheddar Cheese 500g,Logistics,Supplier D,2025-01-02,65,207.91,13514.15,Contract,CHEDDAR02
+ZCHEDDAR01_B,Cheddar Cheese 200g,Production,Supplier C,2024-10-04,77,222.45,17128.65,One-off,CHEDDAR01
+XMILK001_B,Whole Milk 1L,Logistics,Supplier E,2025-04-14,83,119.45,9914.35,Contract,MILK001
+CHEDDAR01_B,Cheddar Cheese 200g,Quality Control,Supplier A,2024-11-08,96,56.29,5403.84,Contract,CHEDDAR01
+YBUTTER02-Y,Unsalted Butter 100g,Sales,Supplier D,2025-08-27,58,100.77,5844.66,One-off,BUTTER02
+YMILK002-X,Whole Milk 500ml,Logistics,Supplier B,2024-10-30,36,183.67,6612.12,Contract,MILK002
+ZMILK002-X,Whole Milk 500ml,Logistics,Supplier D,2025-05-25,39,159.57,6223.23,Contract,MILK002
+BUTTER01,Salted Butter 100g,Logistics,Supplier B,2025-01-08,99,218.0,21582.0,One-off,BUTTER01
+YOGURT01-Y,Plain Yogurt 150g,Logistics,Supplier D,2025-05-26,39,115.88,4519.32,One-off,OGURT01
+YMILK001,Whole Milk 1L,Logistics,Supplier C,2025-04-09,29,235.64,6833.56,One-off,MILK001
+YMILK001,Whole Milk 1L,Quality Control,Supplier D,2024-10-02,99,146.01,14454.99,Contract,MILK001
+XMILK001_B,Whole Milk 1L,Quality Control,Supplier B,2025-05-01,76,196.76,14953.76,Contract,MILK001
+ZMILK001-X,Whole Milk 1L,Procurement,Supplier A,2025-02-23,23,147.67,3396.41,Contract,MILK001
+YCHEDDAR01_B,Cheddar Cheese 200g,Procurement,Supplier D,2024-10-12,76,230.33,17505.08,Contract,CHEDDAR01
+YCHEDDAR02_A,Cheddar Cheese 500g,Quality Control,Supplier E,2025-01-28,7,220.29,1542.03,One-off,CHEDDAR02
+ZBUTTER01-Y,Salted Butter 100g,Quality Control,Supplier A,2024-11-10,61,90.65,5529.65,One-off,BUTTER01
+XMILK001-Y,Whole Milk 1L,Procurement,Supplier D,2025-07-11,10,168.1,1681.0,Contract,MILK001
+YCREAM02,Light Cream 250ml,Logistics,Supplier A,2024-11-13,2,248.12,496.24,One-off,CREAM02
+BUTTER02-X,Unsalted Butter 100g,Production,Supplier D,2025-03-31,83,239.02,19838.66,Contract,BUTTER02
+XYOGURT02-Y,Flavored Yogurt 150g,Sales,Supplier C,2025-01-10,16,55.39,886.24,One-off,YOGURT02
+MILK001-X,Whole Milk 1L,Quality Control,Supplier C,2025-06-08,92,87.3,8031.6,One-off,MILK001
+YBUTTER02_A,Unsalted Butter 100g,Sales,Supplier E,2025-06-19,12,92.27,1107.24,Contract,BUTTER02
+YCHEDDAR01_B,Cheddar Cheese 200g,Production,Supplier D,2025-01-06,49,229.38,11239.62,Contract,CHEDDAR01
+ZCHEDDAR01,Cheddar Cheese 200g,Logistics,Supplier E,2025-02-07,94,91.25,8577.5,Contract,CHEDDAR01
+MILK001,Whole Milk 1L,Procurement,Supplier C,2025-03-09,5,140.77,703.85,Contract,MILK001
+XCREAM02_B,Light Cream 250ml,Sales,Supplier C,2024-09-27,40,60.51,2420.4,One-off,CREAM02

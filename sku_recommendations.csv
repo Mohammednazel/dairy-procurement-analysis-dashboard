@@ -1,0 +1,11 @@
+Normalized_SKU,Purchase_Count,Total_Quantity,Supplier_Count,Department_Count,Is_Supplier_Fragmented,Is_Department_Fragmented,Recommended_Supplier,Best_Avg_Unit_Price,Consolidation_Opportunity,Department_Consolidation_Recommended,Contract_Opportunity
+BUTTER01,94,4569,5,5,True,True,Supplier A,142.8342105263158,True,True,True
+BUTTER02,114,5360,5,5,True,True,Supplier A,133.25826086956522,True,True,True
+CHEDDAR01,108,5510,5,5,True,True,Supplier A,141.00799999999998,True,True,True
+CHEDDAR02,102,4881,5,5,True,True,Supplier C,144.65214285714288,True,True,True
+CREAM01,77,3862,5,5,True,True,Supplier B,130.67,True,True,True
+CREAM02,111,5308,5,5,True,True,Supplier C,137.32409090909093,True,True,True
+MILK001,112,5388,5,5,True,True,Supplier D,131.9575,True,True,True
+MILK002,97,4893,5,5,True,True,Supplier D,126.30894736842104,True,True,True
+YOGURT01,95,5087,5,5,True,True,Supplier E,140.63666666666666,True,True,True
+YOGURT02,90,4584,5,5,True,True,Supplier C,127.14136363636364,True,True,True
